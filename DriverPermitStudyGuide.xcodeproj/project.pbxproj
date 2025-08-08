@@ -1,0 +1,578 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		D86EEAFA2E469C7500C31226 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D86EEAE22E469C7400C31226 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D86EEAE92E469C7400C31226;
+			remoteInfo = DriverPermitStudyGuide;
+		};
+		D86EEB042E469C7500C31226 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D86EEAE22E469C7400C31226 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D86EEAE92E469C7400C31226;
+			remoteInfo = DriverPermitStudyGuide;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D86EEAEA2E469C7400C31226 /* DriverPermitStudyGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DriverPermitStudyGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D86EEAF92E469C7500C31226 /* DriverPermitStudyGuideTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DriverPermitStudyGuideTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D86EEB032E469C7500C31226 /* DriverPermitStudyGuideUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DriverPermitStudyGuideUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D86EEAEC2E469C7400C31226 /* DriverPermitStudyGuide */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DriverPermitStudyGuide;
+			sourceTree = "<group>";
+		};
+		D86EEAFC2E469C7500C31226 /* DriverPermitStudyGuideTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DriverPermitStudyGuideTests;
+			sourceTree = "<group>";
+		};
+		D86EEB062E469C7500C31226 /* DriverPermitStudyGuideUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DriverPermitStudyGuideUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D86EEAE72E469C7400C31226 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D86EEAF62E469C7500C31226 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D86EEB002E469C7500C31226 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D86EEAE12E469C7400C31226 = {
+			isa = PBXGroup;
+			children = (
+				D86EEAEC2E469C7400C31226 /* DriverPermitStudyGuide */,
+				D86EEAFC2E469C7500C31226 /* DriverPermitStudyGuideTests */,
+				D86EEB062E469C7500C31226 /* DriverPermitStudyGuideUITests */,
+				D86EEAEB2E469C7400C31226 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D86EEAEB2E469C7400C31226 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D86EEAEA2E469C7400C31226 /* DriverPermitStudyGuide.app */,
+				D86EEAF92E469C7500C31226 /* DriverPermitStudyGuideTests.xctest */,
+				D86EEB032E469C7500C31226 /* DriverPermitStudyGuideUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D86EEAE92E469C7400C31226 /* DriverPermitStudyGuide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D86EEB0D2E469C7500C31226 /* Build configuration list for PBXNativeTarget "DriverPermitStudyGuide" */;
+			buildPhases = (
+				D86EEAE62E469C7400C31226 /* Sources */,
+				D86EEAE72E469C7400C31226 /* Frameworks */,
+				D86EEAE82E469C7400C31226 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D86EEAEC2E469C7400C31226 /* DriverPermitStudyGuide */,
+			);
+			name = DriverPermitStudyGuide;
+			packageProductDependencies = (
+			);
+			productName = DriverPermitStudyGuide;
+			productReference = D86EEAEA2E469C7400C31226 /* DriverPermitStudyGuide.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D86EEAF82E469C7500C31226 /* DriverPermitStudyGuideTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D86EEB102E469C7500C31226 /* Build configuration list for PBXNativeTarget "DriverPermitStudyGuideTests" */;
+			buildPhases = (
+				D86EEAF52E469C7500C31226 /* Sources */,
+				D86EEAF62E469C7500C31226 /* Frameworks */,
+				D86EEAF72E469C7500C31226 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D86EEAFB2E469C7500C31226 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D86EEAFC2E469C7500C31226 /* DriverPermitStudyGuideTests */,
+			);
+			name = DriverPermitStudyGuideTests;
+			packageProductDependencies = (
+			);
+			productName = DriverPermitStudyGuideTests;
+			productReference = D86EEAF92E469C7500C31226 /* DriverPermitStudyGuideTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D86EEB022E469C7500C31226 /* DriverPermitStudyGuideUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D86EEB132E469C7500C31226 /* Build configuration list for PBXNativeTarget "DriverPermitStudyGuideUITests" */;
+			buildPhases = (
+				D86EEAFF2E469C7500C31226 /* Sources */,
+				D86EEB002E469C7500C31226 /* Frameworks */,
+				D86EEB012E469C7500C31226 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D86EEB052E469C7500C31226 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D86EEB062E469C7500C31226 /* DriverPermitStudyGuideUITests */,
+			);
+			name = DriverPermitStudyGuideUITests;
+			packageProductDependencies = (
+			);
+			productName = DriverPermitStudyGuideUITests;
+			productReference = D86EEB032E469C7500C31226 /* DriverPermitStudyGuideUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D86EEAE22E469C7400C31226 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					D86EEAE92E469C7400C31226 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					D86EEAF82E469C7500C31226 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = D86EEAE92E469C7400C31226;
+					};
+					D86EEB022E469C7500C31226 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = D86EEAE92E469C7400C31226;
+					};
+				};
+			};
+			buildConfigurationList = D86EEAE52E469C7400C31226 /* Build configuration list for PBXProject "DriverPermitStudyGuide" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D86EEAE12E469C7400C31226;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D86EEAEB2E469C7400C31226 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D86EEAE92E469C7400C31226 /* DriverPermitStudyGuide */,
+				D86EEAF82E469C7500C31226 /* DriverPermitStudyGuideTests */,
+				D86EEB022E469C7500C31226 /* DriverPermitStudyGuideUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D86EEAE82E469C7400C31226 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D86EEAF72E469C7500C31226 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D86EEB012E469C7500C31226 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D86EEAE62E469C7400C31226 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D86EEAF52E469C7500C31226 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D86EEAFF2E469C7500C31226 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D86EEAFB2E469C7500C31226 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D86EEAE92E469C7400C31226 /* DriverPermitStudyGuide */;
+			targetProxy = D86EEAFA2E469C7500C31226 /* PBXContainerItemProxy */;
+		};
+		D86EEB052E469C7500C31226 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D86EEAE92E469C7400C31226 /* DriverPermitStudyGuide */;
+			targetProxy = D86EEB042E469C7500C31226 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D86EEB0B2E469C7500C31226 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D86EEB0C2E469C7500C31226 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D86EEB0E2E469C7500C31226 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LearningSwift.DriverPermitStudyGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D86EEB0F2E469C7500C31226 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LearningSwift.DriverPermitStudyGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D86EEB112E469C7500C31226 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LearningSwift.DriverPermitStudyGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DriverPermitStudyGuide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DriverPermitStudyGuide";
+			};
+			name = Debug;
+		};
+		D86EEB122E469C7500C31226 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LearningSwift.DriverPermitStudyGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DriverPermitStudyGuide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DriverPermitStudyGuide";
+			};
+			name = Release;
+		};
+		D86EEB142E469C7500C31226 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LearningSwift.DriverPermitStudyGuideUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = DriverPermitStudyGuide;
+			};
+			name = Debug;
+		};
+		D86EEB152E469C7500C31226 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = X9PT5KMK89;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LearningSwift.DriverPermitStudyGuideUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = DriverPermitStudyGuide;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D86EEAE52E469C7400C31226 /* Build configuration list for PBXProject "DriverPermitStudyGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D86EEB0B2E469C7500C31226 /* Debug */,
+				D86EEB0C2E469C7500C31226 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D86EEB0D2E469C7500C31226 /* Build configuration list for PBXNativeTarget "DriverPermitStudyGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D86EEB0E2E469C7500C31226 /* Debug */,
+				D86EEB0F2E469C7500C31226 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D86EEB102E469C7500C31226 /* Build configuration list for PBXNativeTarget "DriverPermitStudyGuideTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D86EEB112E469C7500C31226 /* Debug */,
+				D86EEB122E469C7500C31226 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D86EEB132E469C7500C31226 /* Build configuration list for PBXNativeTarget "DriverPermitStudyGuideUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D86EEB142E469C7500C31226 /* Debug */,
+				D86EEB152E469C7500C31226 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D86EEAE22E469C7400C31226 /* Project object */;
+}
