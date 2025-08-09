@@ -6,6 +6,25 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D86EED812E46B4E800C31226 /* CardState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED6C2E46B4E800C31226 /* CardState.swift */; };
+		D86EED822E46B4E800C31226 /* FSRS.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED722E46B4E800C31226 /* FSRS.swift */; };
+		D86EED832E46B4E800C31226 /* DriverPermitStudyGuideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED7D2E46B4E800C31226 /* DriverPermitStudyGuideApp.swift */; };
+		D86EED842E46B4E800C31226 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED7A2E46B4E800C31226 /* SettingsView.swift */; };
+		D86EED852E46B4E800C31226 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED762E46B4E800C31226 /* Theme.swift */; };
+		D86EED862E46B4E800C31226 /* QuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED792E46B4E800C31226 /* QuestionView.swift */; };
+		D86EED872E46B4E800C31226 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED6A2E46B4E800C31226 /* DataStore.swift */; };
+		D86EED882E46B4E800C31226 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED6D2E46B4E800C31226 /* Question.swift */; };
+		D86EED892E46B4E800C31226 /* Sidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED7B2E46B4E800C31226 /* Sidebar.swift */; };
+		D86EED8A2E46B4E800C31226 /* Difficulty.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED742E46B4E800C31226 /* Difficulty.swift */; };
+		D86EED8B2E46B4E800C31226 /* FilePaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED752E46B4E800C31226 /* FilePaths.swift */; };
+		D86EED8C2E46B4E800C31226 /* LearnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D86EED782E46B4E800C31226 /* LearnView.swift */; };
+		D86EED8D2E46B4E800C31226 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = D86EED7F2E46B4E800C31226 /* README.md */; };
+		D86EED902E46B4E800C31226 /* LICENSE-ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = D86EED7E2E46B4E800C31226 /* LICENSE-ATTRIBUTION.txt */; };
+		D86EEE4C2E470DC800C31226 /* assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D86EEE4B2E470DC800C31226 /* assets.xcassets */; };
+		D8FD858C2E47F4B000345241 /* QuestionBank.json in Resources */ = {isa = PBXBuildFile; fileRef = D8FD858B2E47F4B000345241 /* QuestionBank.json */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		D86EEAFA2E469C7500C31226 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,25 +46,23 @@
 		D86EEAEA2E469C7400C31226 /* DriverPermitStudyGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DriverPermitStudyGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D86EEAF92E469C7500C31226 /* DriverPermitStudyGuideTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DriverPermitStudyGuideTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D86EEB032E469C7500C31226 /* DriverPermitStudyGuideUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DriverPermitStudyGuideUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D86EED6A2E46B4E800C31226 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		D86EED6C2E46B4E800C31226 /* CardState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardState.swift; sourceTree = "<group>"; };
+		D86EED6D2E46B4E800C31226 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		D86EED722E46B4E800C31226 /* FSRS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSRS.swift; sourceTree = "<group>"; };
+		D86EED742E46B4E800C31226 /* Difficulty.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Difficulty.swift; sourceTree = "<group>"; };
+		D86EED752E46B4E800C31226 /* FilePaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilePaths.swift; sourceTree = "<group>"; };
+		D86EED762E46B4E800C31226 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D86EED782E46B4E800C31226 /* LearnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnView.swift; sourceTree = "<group>"; };
+		D86EED792E46B4E800C31226 /* QuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionView.swift; sourceTree = "<group>"; };
+		D86EED7A2E46B4E800C31226 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D86EED7B2E46B4E800C31226 /* Sidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sidebar.swift; sourceTree = "<group>"; };
+		D86EED7D2E46B4E800C31226 /* DriverPermitStudyGuideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverPermitStudyGuideApp.swift; sourceTree = "<group>"; };
+		D86EED7E2E46B4E800C31226 /* LICENSE-ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "LICENSE-ATTRIBUTION.txt"; sourceTree = "<group>"; };
+		D86EED7F2E46B4E800C31226 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		D86EEE4B2E470DC800C31226 /* assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = assets.xcassets; sourceTree = "<group>"; };
+		D8FD858B2E47F4B000345241 /* QuestionBank.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = QuestionBank.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		D86EEAEC2E469C7400C31226 /* DriverPermitStudyGuide */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DriverPermitStudyGuide;
-			sourceTree = "<group>";
-		};
-		D86EEAFC2E469C7500C31226 /* DriverPermitStudyGuideTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DriverPermitStudyGuideTests;
-			sourceTree = "<group>";
-		};
-		D86EEB062E469C7500C31226 /* DriverPermitStudyGuideUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DriverPermitStudyGuideUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D86EEAE72E469C7400C31226 /* Frameworks */ = {
@@ -75,9 +92,7 @@
 		D86EEAE12E469C7400C31226 = {
 			isa = PBXGroup;
 			children = (
-				D86EEAEC2E469C7400C31226 /* DriverPermitStudyGuide */,
-				D86EEAFC2E469C7500C31226 /* DriverPermitStudyGuideTests */,
-				D86EEB062E469C7500C31226 /* DriverPermitStudyGuideUITests */,
+				D86EED802E46B4E800C31226 /* DriverPermitStudyGuide */,
 				D86EEAEB2E469C7400C31226 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +105,77 @@
 				D86EEB032E469C7500C31226 /* DriverPermitStudyGuideUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		D86EED6B2E46B4E800C31226 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				D86EED6A2E46B4E800C31226 /* DataStore.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		D86EED6E2E46B4E800C31226 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D86EED6C2E46B4E800C31226 /* CardState.swift */,
+				D86EED6D2E46B4E800C31226 /* Question.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D86EED712E46B4E800C31226 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D8FD858B2E47F4B000345241 /* QuestionBank.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D86EED732E46B4E800C31226 /* SRS */ = {
+			isa = PBXGroup;
+			children = (
+				D86EED722E46B4E800C31226 /* FSRS.swift */,
+			);
+			path = SRS;
+			sourceTree = "<group>";
+		};
+		D86EED772E46B4E800C31226 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				D86EED742E46B4E800C31226 /* Difficulty.swift */,
+				D86EED752E46B4E800C31226 /* FilePaths.swift */,
+				D86EED762E46B4E800C31226 /* Theme.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		D86EED7C2E46B4E800C31226 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D86EED782E46B4E800C31226 /* LearnView.swift */,
+				D86EED792E46B4E800C31226 /* QuestionView.swift */,
+				D86EED7A2E46B4E800C31226 /* SettingsView.swift */,
+				D86EED7B2E46B4E800C31226 /* Sidebar.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D86EED802E46B4E800C31226 /* DriverPermitStudyGuide */ = {
+			isa = PBXGroup;
+			children = (
+				D86EED6B2E46B4E800C31226 /* Data */,
+				D86EED6E2E46B4E800C31226 /* Models */,
+				D86EED712E46B4E800C31226 /* Resources */,
+				D86EED732E46B4E800C31226 /* SRS */,
+				D86EED772E46B4E800C31226 /* Utils */,
+				D86EED7C2E46B4E800C31226 /* Views */,
+				D86EED7D2E46B4E800C31226 /* DriverPermitStudyGuideApp.swift */,
+				D86EED7E2E46B4E800C31226 /* LICENSE-ATTRIBUTION.txt */,
+				D86EED7F2E46B4E800C31226 /* README.md */,
+				D86EEE4B2E470DC800C31226 /* assets.xcassets */,
+			);
+			path = DriverPermitStudyGuide;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -106,9 +192,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				D86EEAEC2E469C7400C31226 /* DriverPermitStudyGuide */,
 			);
 			name = DriverPermitStudyGuide;
 			packageProductDependencies = (
@@ -130,9 +213,6 @@
 			dependencies = (
 				D86EEAFB2E469C7500C31226 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				D86EEAFC2E469C7500C31226 /* DriverPermitStudyGuideTests */,
-			);
 			name = DriverPermitStudyGuideTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +232,6 @@
 			);
 			dependencies = (
 				D86EEB052E469C7500C31226 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				D86EEB062E469C7500C31226 /* DriverPermitStudyGuideUITests */,
 			);
 			name = DriverPermitStudyGuideUITests;
 			packageProductDependencies = (
@@ -212,6 +289,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D86EED8D2E46B4E800C31226 /* README.md in Resources */,
+				D86EED902E46B4E800C31226 /* LICENSE-ATTRIBUTION.txt in Resources */,
+				D86EEE4C2E470DC800C31226 /* assets.xcassets in Resources */,
+				D8FD858C2E47F4B000345241 /* QuestionBank.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +317,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D86EED812E46B4E800C31226 /* CardState.swift in Sources */,
+				D86EED822E46B4E800C31226 /* FSRS.swift in Sources */,
+				D86EED832E46B4E800C31226 /* DriverPermitStudyGuideApp.swift in Sources */,
+				D86EED842E46B4E800C31226 /* SettingsView.swift in Sources */,
+				D86EED852E46B4E800C31226 /* Theme.swift in Sources */,
+				D86EED862E46B4E800C31226 /* QuestionView.swift in Sources */,
+				D86EED872E46B4E800C31226 /* DataStore.swift in Sources */,
+				D86EED882E46B4E800C31226 /* Question.swift in Sources */,
+				D86EED892E46B4E800C31226 /* Sidebar.swift in Sources */,
+				D86EED8A2E46B4E800C31226 /* Difficulty.swift in Sources */,
+				D86EED8B2E46B4E800C31226 /* FilePaths.swift in Sources */,
+				D86EED8C2E46B4E800C31226 /* LearnView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -394,6 +487,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -426,6 +520,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;

@@ -1,0 +1,4079 @@
+[
+  {
+    "id": "2bdd743f-768e-4d5b-b3f4-025214a4b9dd",
+    "prompt": "When parking uphill on a two-way street with a curb, your front wheels should be:",
+    "choices": [
+      {
+        "text": "Turned to the right (away from the street)"
+      },
+      {
+        "text": "Parallel to the curb"
+      },
+      {
+        "text": "Turned to the left (toward the street)"
+      },
+      {
+        "text": "It does not matter which way you turn your wheels"
+      }
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "When parking uphill on a two-way street with a curb, you should turn your wheels toward the center of the road so the vehicle will roll into the curb if the brakes fail.",
+    "tags": [
+      "Parking",
+      "Hill Parking"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 13"
+  },
+  {
+    "id": "3f816c1e-824f-47db-adc8-f2e5e1c62cde",
+    "prompt": "A person 21 years of age or older is considered to be driving under the influence (DUI) with a Blood Alcohol Concentration (BAC) of: ",
+    "choices": [
+      {
+        "text": "0.05% or higher"
+      },
+      {
+        "text": "0.08% or higher"
+      },
+      {
+        "text": "0.10% or higher"
+      },
+      {
+        "text": "0.01% or higher"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "It is illegal for a person 21 years of age or older to drive with a blood alcohol concentration (BAC) of 0.08% or higher.",
+    "tags": [
+      "DUI",
+      "BAC"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 9: Alcohol and Drugs; dmv-cheat-sheet-california-en-car-premium.pdf — Page 4"
+  },
+  {
+    "id": "46154408-bc58-46eb-820b-a3e18a0c19dc",
+    "prompt": "You may drive in a bike lane: ",
+    "choices": [
+      {
+        "text": "Whenever it is safe to do so"
+      },
+      {
+        "text": "No more than 200 feet before making a right turn"
+      },
+      {
+        "text": "For up to 500 feet before making a right turn"
+      },
+      {
+        "text": "Only if you are a bicyclist"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You may drive in a bike lane for no more than 200 feet before making a right turn.",
+    "tags": [
+      "Lane Usage",
+      "Bike Lane"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 4"
+  },
+  {
+    "id": "464964cb-5c7c-458e-b54f-d2a9c9d6667a",
+    "prompt": "When being followed by a tailgater, the best course of action is to: ",
+    "choices": [
+      {
+        "text": "Brake suddenly to warn them"
+      },
+      {
+        "text": "Speed up to create distance"
+      },
+      {
+        "text": "Change lanes when safe"
+      },
+      {
+        "text": "Ignore them and continue driving at the same speed"
+      }
+    ],
+    "correctIndices": [
+      2
+    ],
+    "explanation": "When being tailgated, you should change lanes when it is safe to do so to allow the tailgater to pass.",
+    "tags": [
+      "Defensive Driving",
+      "Tailgating"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 17"
+  },
+  {
+    "id": "9be8afb3-3116-444e-bd14-185396221f0d",
+    "prompt": "You must notify the DMV of an address change within: ",
+    "choices": [
+      {
+        "text": "5 days"
+      },
+      {
+        "text": "10 days"
+      },
+      {
+        "text": "15 days"
+      },
+      {
+        "text": "30 days"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you move, you must notify the DMV of your new address within 10 days.",
+    "tags": [
+      "DMV Procedures",
+      "Address Change"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 4: Changing, Replacing, and Renewing Your Driver's License"
+  },
+  {
+    "id": "fa4a61e7-718e-483f-b899-c3d6cf7fdca8",
+    "prompt": "The 'Basic Speed Law' in California means: ",
+    "choices": [
+      {
+        "text": "You should always drive at the posted speed limit"
+      },
+      {
+        "text": "You may never drive faster than is safe for current conditions"
+      },
+      {
+        "text": "The speed limit is a suggestion, not a law"
+      },
+      {
+        "text": "You must drive at least 10 mph below the speed limit in bad weather"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "California's 'Basic Speed Law' states that you may never drive faster than is safe for current conditions, regardless of the posted speed limit.",
+    "tags": [
+      "Speed Laws",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 4"
+  },
+  {
+    "id": "98dfa5a8-661d-4e6a-b163-5c3401e6971e",
+    "prompt": "If your cell phone rings while you are driving and you do not have a hands-free device, you should: ",
+    "choices": [
+      {
+        "text": "Answer it quickly"
+      },
+      {
+        "text": "Let the call go to voicemail"
+      },
+      {
+        "text": "Pull over to the side of the road to answer it"
+      },
+      {
+        "text": "Text the caller that you are driving"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If your cell phone rings while you are driving and you do not have a hands-free device, you should let the call go to voicemail to avoid distractions.",
+    "tags": [
+      "Distracted Driving",
+      "Cell Phone Use"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 5"
+  },
+  {
+    "id": "131cd606-9c59-4269-ae1a-6285c6676db5",
+    "prompt": "A solid yellow line next to a broken yellow line means that vehicles: ",
+    "choices": [
+      {
+        "text": "Next to the broken line may pass"
+      },
+      {
+        "text": "Next to the solid line may pass"
+      },
+      {
+        "text": "On both sides may pass"
+      },
+      {
+        "text": "On neither side may pass"
+      }
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "A solid yellow line next to a broken yellow line means that vehicles on the side with the broken line may pass when it is safe to do so.",
+    "tags": [
+      "Lane Markings",
+      "Passing"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 5"
+  },
+  {
+    "id": "eec8a936-cb51-4134-86e1-8b65094559b6",
+    "prompt": "You are involved in a minor collision at an intersection with no injuries and very little vehicle damage. You should: ",
+    "choices": [
+      {
+        "text": "Leave your vehicle in the traffic lane"
+      },
+      {
+        "text": "Move your vehicle out of the traffic lane, if possible"
+      },
+      {
+        "text": "Wait for the police to arrive before moving your vehicle"
+      },
+      {
+        "text": "Immediately drive away from the scene"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you are involved in a minor collision with no injuries, you should move your vehicle out of the traffic lane if it is safe to do so.",
+    "tags": [
+      "Accidents",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 10: Financial Responsibility, Insurance Requirements, and Collisions; dmv-cheat-sheet-california-en-car-premium.pdf — Page 5"
+  },
+  {
+    "id": "40dfb6e6-8707-4e41-986e-d18086445bab",
+    "prompt": "It is illegal to smoke inside a vehicle when a person younger than what age is present?",
+    "choices": [
+      {
+        "text": "16 years old"
+      },
+      {
+        "text": "18 years old"
+      },
+      {
+        "text": "21 years old"
+      },
+      {
+        "text": "12 years old"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "It is illegal to smoke inside a vehicle at any time when a person younger than 18 years of age is present.",
+    "tags": [
+      "Laws",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 5"
+  },
+  {
+    "id": "106d4518-1e6d-4466-bc30-6703705d8ad6",
+    "prompt": "If there is no crosswalk and you see a pedestrian crossing your lane, you should: ",
+    "choices": [
+      {
+        "text": "Honk to warn the pedestrian"
+      },
+      {
+        "text": "Stop and let the pedestrian finish crossing"
+      },
+      {
+        "text": "Slow down and drive around the pedestrian"
+      },
+      {
+        "text": "Continue driving as you have the right-of-way"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Drivers must always yield the right-of-way to pedestrians in the roadway, even if there is not a marked crosswalk.",
+    "tags": [
+      "Pedestrian Safety",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 6"
+  },
+  {
+    "id": "3d70ff7a-e813-4ddc-9e82-ae4a5f396719",
+    "prompt": "When driving on the freeway behind a large truck, you should drive: ",
+    "choices": [
+      {
+        "text": "Closer to the truck to reduce wind resistance"
+      },
+      {
+        "text": "Farther behind the truck than you would for a passenger vehicle"
+      },
+      {
+        "text": "In the truck's blind spot"
+      },
+      {
+        "text": "At the same following distance as for a passenger vehicle"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You should follow farther behind a large truck than you would a passenger vehicle because trucks have larger blind spots and require more room to stop.",
+    "tags": [
+      "Defensive Driving",
+      "Truck Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 6"
+  },
+  {
+    "id": "d8c1cf68-372c-4824-b93c-6af3f84633eb",
+    "prompt": "You must yield to a pedestrian using a white cane or guide dog: ",
+    "choices": [
+      {
+        "text": "Only at crosswalks"
+      },
+      {
+        "text": "At all times"
+      },
+      {
+        "text": "Only when the pedestrian is in your lane"
+      },
+      {
+        "text": "Unless you are in a hurry"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Pedestrians using guide dogs or white canes must be given the right-of-way at all times.",
+    "tags": [
+      "Pedestrian Safety",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 6"
+  },
+  {
+    "id": "ae088d71-5071-46cb-a784-e0b4d3a52396",
+    "prompt": "To see vehicles in your blind spots, you must: ",
+    "choices": [
+      {
+        "text": "Look over your shoulders"
+      },
+      {
+        "text": "Only use your mirrors"
+      },
+      {
+        "text": "Turn your head completely around"
+      },
+      {
+        "text": "Ask your passengers to look"
+      }
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "To check your blind spots, you should look over your shoulders, as these are areas that cannot be seen using your mirrors.",
+    "tags": [
+      "Defensive Driving",
+      "Blind Spots"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 6"
+  },
+  {
+    "id": "b9261203-04be-48ba-87b5-727fa0218aa2",
+    "prompt": "When traffic is merging into your lane on the freeway, you should: ",
+    "choices": [
+      {
+        "text": "Speed up to get ahead of the merging traffic"
+      },
+      {
+        "text": "Make room for the merging traffic, if possible"
+      },
+      {
+        "text": "Honk to let them know you are there"
+      },
+      {
+        "text": "Maintain your speed and lane position"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When traffic permits, you should make room to allow vehicles to safely merge into your lane.",
+    "tags": [
+      "Freeway Driving",
+      "Merging"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 6"
+  },
+  {
+    "id": "8a0ddca0-b463-48d4-ac8a-3ded3ac36f36",
+    "prompt": "If a traffic signal light is not working, you must: ",
+    "choices": [
+      {
+        "text": "Proceed with caution"
+      },
+      {
+        "text": "Stop, then proceed when safe"
+      },
+      {
+        "text": "Treat it as a yield sign"
+      },
+      {
+        "text": "Wait for a police officer to direct traffic"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If a traffic signal is not working, you should treat the intersection as if it is controlled by stop signs in all directions.",
+    "tags": [
+      "Traffic Signals",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 7"
+  },
+  {
+    "id": "cad9b4bd-5fd1-4361-b2c1-bc176469d151",
+    "prompt": "Extra space in front of a large truck is needed for: ",
+    "choices": [
+      {
+        "text": "The truck driver to stop the vehicle"
+      },
+      {
+        "text": "You to see around the truck"
+      },
+      {
+        "text": "The truck to make wide turns"
+      },
+      {
+        "text": "You to pass the truck easily"
+      }
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Because they are larger, trucks take longer to stop than cars traveling at the same speed. Other drivers should not pull in front of a truck and then slow down or stop.",
+    "tags": [
+      "Defensive Driving",
+      "Truck Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 7"
+  },
+  {
+    "id": "6b66a125-1663-4dcf-b886-20f4b3b896b4",
+    "prompt": "When passing another vehicle, it is safe to return to your lane if you: ",
+    "choices": [
+      {
+        "text": "Are at least 10 feet ahead of the passed vehicle"
+      },
+      {
+        "text": "See the vehicle's headlights in your rearview mirror"
+      },
+      {
+        "text": "Can no longer see the vehicle in your mirrors"
+      },
+      {
+        "text": "Hear the other driver honk"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Before returning to your original lane after passing, you must make sure you are not dangerously close to the vehicle you have just passed. When you can see both of the vehicle's headlights in your rearview mirror, you may have enough room to return to the lane.",
+    "tags": [
+      "Passing",
+      "Lane Changing"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 7"
+  },
+  {
+    "id": "bbd808a6-b781-48cb-b072-b167dbc80265",
+    "prompt": "You consent to take a chemical test for the alcohol content of your blood, breath, or urine: ",
+    "choices": [
+      {
+        "text": "Only if you are involved in a collision"
+      },
+      {
+        "text": "Whenever you drive in California"
+      },
+      {
+        "text": "Only if you are arrested for DUI"
+      },
+      {
+        "text": "You do not have to consent to a chemical test"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "By driving in California, you consent to have your breath, blood, or urine tested if you are arrested for suspicion of driving under the influence of alcohol and/or drugs.",
+    "tags": [
+      "DUI",
+      "Implied Consent"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 9: Alcohol and Drugs; dmv-cheat-sheet-california-en-car-premium.pdf — Page 7"
+  },
+  {
+    "id": "a1dabb84-c302-4321-9dc9-a7ca0d93bd8d",
+    "prompt": "When driving at night on a dimly lit street, you should: ",
+    "choices": [
+      {
+        "text": "Drive slowly enough that you can stop within the area illuminated by your headlights"
+      },
+      {
+        "text": "Use your high beams at all times"
+      },
+      {
+        "text": "Follow the vehicle in front of you closely"
+      },
+      {
+        "text": "Drive with your parking lights on"
+      }
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "You should drive more slowly at night than during the day because it is not possible to see as far ahead at night. You should make sure that you can stop within the area illuminated by your headlights.",
+    "tags": [
+      "Night Driving",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 7"
+  },
+  {
+    "id": "e640ceff-5a7e-4839-a315-f7abb6de0d04",
+    "prompt": "You may drive off the paved roadway to pass another vehicle: ",
+    "choices": [
+      {
+        "text": "If the shoulder is wide enough"
+      },
+      {
+        "text": "Under no circumstances"
+      },
+      {
+        "text": "Only if the other vehicle is turning left"
+      },
+      {
+        "text": "If you are in a hurry"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You may never drive off the paved or main-traveled portion of the road to pass another vehicle.",
+    "tags": [
+      "Passing",
+      "Illegal Maneuvers"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 8"
+  },
+  {
+    "id": "0a59a01b-4f4b-4573-bd27-565a65e2924f",
+    "prompt": "When approaching a railroad crossing with no warning devices and you are unable to see 400 feet down the tracks in one direction, the speed limit is: ",
+    "choices": [
+      {
+        "text": "25 mph"
+      },
+      {
+        "text": "15 mph"
+      },
+      {
+        "text": "20 mph"
+      },
+      {
+        "text": "30 mph"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Within 100 feet of a railroad crossing where you cannot see 400 feet down the tracks in both directions, the speed limit is 15 mph.",
+    "tags": [
+      "Speed Limits",
+      "Railroad Crossings"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 8"
+  },
+  {
+    "id": "c346c181-46eb-4acf-9418-c4335149c395",
+    "prompt": "When parking your vehicle parallel to the curb on a level street, your wheels must be within: ",
+    "choices": [
+      {
+        "text": "12 inches of the curb"
+      },
+      {
+        "text": "18 inches of the curb"
+      },
+      {
+        "text": "24 inches of the curb"
+      },
+      {
+        "text": "6 inches of the curb"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When parking alongside the curb on a level street, the front and back wheels of your vehicle must be parallel with and within 18 inches of the curb.",
+    "tags": [
+      "Parking",
+      "Parallel Parking"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 8"
+  },
+  {
+    "id": "e4dc47f3-70a4-43f7-a4af-54d27ff523ae",
+    "prompt": "When you are merging onto the freeway, you should be driving: ",
+    "choices": [
+      {
+        "text": "Slower than the traffic on the freeway"
+      },
+      {
+        "text": "At or near the speed of traffic on the freeway"
+      },
+      {
+        "text": "Faster than the traffic on the freeway"
+      },
+      {
+        "text": "At the posted speed limit for the on-ramp"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When merging onto a freeway, you should enter at or near the speed of traffic.",
+    "tags": [
+      "Freeway Driving",
+      "Merging"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 8"
+  },
+  {
+    "id": "c5231537-bcaf-4f62-968f-790d226c9708",
+    "prompt": "To avoid last-minute moves, you should be looking down the road to where your vehicle will be in about: ",
+    "choices": [
+      {
+        "text": "5 to 10 seconds"
+      },
+      {
+        "text": "10 to 15 seconds"
+      },
+      {
+        "text": "15 to 20 seconds"
+      },
+      {
+        "text": "20 to 25 seconds"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "To avoid last-minute moves, you should scan the road 10 to 15 seconds ahead of your vehicle. This allows you to see hazards before meeting them.",
+    "tags": [
+      "Defensive Driving",
+      "Scanning"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 8"
+  },
+  {
+    "id": "75dbbcdd-1dc2-4b7c-a894-be7c05886e71",
+    "prompt": "You should signal for a turn at least: ",
+    "choices": [
+      {
+        "text": "50 feet before the turn"
+      },
+      {
+        "text": "100 feet before the turn"
+      },
+      {
+        "text": "150 feet before the turn"
+      },
+      {
+        "text": "200 feet before the turn"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You should signal at least 100 feet before you turn.",
+    "tags": [
+      "Signaling",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 9"
+  },
+  {
+    "id": "5463c1ce-9f0a-4d80-bcc6-0c78c8c4e101",
+    "prompt": "Unless otherwise posted, the speed limit in a residential area is: ",
+    "choices": [
+      {
+        "text": "20 mph"
+      },
+      {
+        "text": "25 mph"
+      },
+      {
+        "text": "30 mph"
+      },
+      {
+        "text": "35 mph"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Unless otherwise posted, the speed limit in business and residential districts is 25 mph.",
+    "tags": [
+      "Speed Limits",
+      "Residential Areas"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 9"
+  },
+  {
+    "id": "5b2de11a-0861-4290-b77c-7999043cc70c",
+    "prompt": "If you are involved in a traffic collision, you are required to complete and submit a written report to the DMV if: ",
+    "choices": [
+      {
+        "text": "There is any property damage"
+      },
+      {
+        "text": "There is property damage in excess of $1,000 or if there are any injuries"
+      },
+      {
+        "text": "Only if there are injuries"
+      },
+      {
+        "text": "Only if the collision was your fault"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If a collision results in death, any injury, or more than $1,000 in damage to anyone's property, each driver involved must file a report with the DMV within 10 days.",
+    "tags": [
+      "Accidents",
+      "Reporting"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 10: Financial Responsibility, Insurance Requirements, and Collisions; dmv-cheat-sheet-california-en-car-premium.pdf — Page 9"
+  },
+  {
+    "id": "285a0f4e-7fdd-4d84-9a4a-576545f46b79",
+    "prompt": "You may not park your vehicle: ",
+    "choices": [
+      {
+        "text": "Next to a green painted curb"
+      },
+      {
+        "text": "Next to a red painted curb"
+      },
+      {
+        "text": "Next to a white painted curb"
+      },
+      {
+        "text": "Next to a yellow painted curb"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "No stopping, standing, or parking is permitted next to a red painted curb.",
+    "tags": [
+      "Parking",
+      "Curb Markings"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 9"
+  },
+  {
+    "id": "3bb8f3b4-a90d-48c7-ae77-c2a609d8d9a0",
+    "prompt": "Two sets of solid double yellow lines that are two or more feet apart: ",
+    "choices": [
+      {
+        "text": "May be crossed to make a left turn"
+      },
+      {
+        "text": "May not be crossed for any reason"
+      },
+      {
+        "text": "May be crossed to pass another vehicle"
+      },
+      {
+        "text": "Indicate a carpool lane"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Two sets of solid double yellow lines spaced two or more feet apart are considered a barrier and may not be crossed for any reason.",
+    "tags": [
+      "Lane Markings",
+      "Illegal Maneuvers"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 10"
+  },
+  {
+    "id": "a29eeceb-be0e-43fd-bae6-5f0d6c88e828",
+    "prompt": "You are driving on a freeway with a posted speed limit of 65 mph. Traffic is traveling at 70 mph. You may legally drive: ",
+    "choices": [
+      {
+        "text": "70 mph to keep up with traffic"
+      },
+      {
+        "text": "No faster than 65 mph"
+      },
+      {
+        "text": "75 mph"
+      },
+      {
+        "text": "At a speed that is safe for conditions"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "On most California highways, the maximum speed limit is 65 mph. You may drive at 70 mph only if the speed limit is posted as such.",
+    "tags": [
+      "Speed Limits",
+      "Freeway Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 10"
+  },
+  {
+    "id": "2c935c81-b207-4bf6-9be4-790299ff7499",
+    "prompt": "If you plan to pass another vehicle, you should: ",
+    "choices": [
+      {
+        "text": "Assume the other driver will let you pass"
+      },
+      {
+        "text": "Not assume the other driver will make space for you to return to your lane"
+      },
+      {
+        "text": "Pass on the right if possible"
+      },
+      {
+        "text": "Flash your headlights to signal your intention"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Even when you signal, you should not assume that the space you want to occupy is free or that other drivers will give you the right-of-way.",
+    "tags": [
+      "Passing",
+      "Defensive Driving"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 10"
+  },
+  {
+    "id": "27f70880-30fd-41cc-94ff-2b3552f5a9c5",
+    "prompt": "A large truck is ahead of you and is turning right onto a street with two lanes in each direction. The truck: ",
+    "choices": [
+      {
+        "text": "Will stay in the right lane"
+      },
+      {
+        "text": "May have to swing wide to complete the right turn"
+      },
+      {
+        "text": "Will turn from the left lane"
+      },
+      {
+        "text": "Will stop before turning"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When a vehicle makes a turn, the rear wheels follow a shorter path than the front wheels. The longer the vehicle, the bigger the difference between the paths of the front and rear wheels. Therefore, long trucks often have to swing wide to complete a right turn.",
+    "tags": [
+      "Truck Safety",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 10"
+  },
+  {
+    "id": "73f65ab9-5db8-46b4-b900-e8b2f699231a",
+    "prompt": "Always stop before crossing railroad tracks when: ",
+    "choices": [
+      {
+        "text": "You are in a hurry"
+      },
+      {
+        "text": "There isn't room on the other side for you to completely cross the tracks"
+      },
+      {
+        "text": "You see a train in the distance"
+      },
+      {
+        "text": "The crossing gates are up"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you need to stop after crossing the tracks, wait until you can completely cross the tracks before proceeding. Make sure your vehicle clears the tracks before you stop.",
+    "tags": [
+      "Railroad Crossings",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 10"
+  },
+  {
+    "id": "793e92ff-4f75-48fa-aef0-23f8d92c94c9",
+    "prompt": "You should use your horn when: ",
+    "choices": [
+      {
+        "text": "Another driver makes a mistake"
+      },
+      {
+        "text": "It may help prevent a collision"
+      },
+      {
+        "text": "To greet a friend"
+      },
+      {
+        "text": "A bicyclist is in your way"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Only use your horn when it is necessary to avoid collisions.",
+    "tags": [
+      "Horn Usage",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 11"
+  },
+  {
+    "id": "980b568c-f8b9-40f1-af30-1f5a5d97a7dc",
+    "prompt": "If you drive more slowly than the flow of traffic, you will most likely: ",
+    "choices": [
+      {
+        "text": "Be a safer driver"
+      },
+      {
+        "text": "Interfere with traffic and receive a ticket"
+      },
+      {
+        "text": "Prevent accidents"
+      },
+      {
+        "text": "Encourage other drivers to slow down"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You must drive more slowly than usual when there is heavy traffic or bad weather. However, if you block the normal and reasonable movement of traffic by driving too slowly, you may be cited.",
+    "tags": [
+      "Speed Laws",
+      "Traffic Flow"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 11"
+  },
+  {
+    "id": "fe667be1-4183-478e-94aa-d541502d7b14",
+    "prompt": "When changing lanes on a freeway, you should signal for at least: ",
+    "choices": [
+      {
+        "text": "3 seconds"
+      },
+      {
+        "text": "5 seconds"
+      },
+      {
+        "text": "7 seconds"
+      },
+      {
+        "text": "10 seconds"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Signal at least five seconds prior to changing lanes on a freeway.",
+    "tags": [
+      "Signaling",
+      "Freeway Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 11"
+  },
+  {
+    "id": "0826757d-837c-449c-acf4-38f126e66f25",
+    "prompt": "Allow extra space in front of your vehicle when following a: ",
+    "choices": [
+      {
+        "text": "Passenger car"
+      },
+      {
+        "text": "Motorcycle"
+      },
+      {
+        "text": "Bicycle"
+      },
+      {
+        "text": "School bus"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Allow for extra space when driving behind a motorcycle. Motorcycles can stop more quickly than other vehicles can and you must have adequate room to stop if the motorcyclist brakes or falls off.",
+    "tags": [
+      "Defensive Driving",
+      "Motorcycle Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 11"
+  },
+  {
+    "id": "5f446a5b-b292-42c6-98a2-b7dea22fbb21",
+    "prompt": "You must show proof of insurance to law enforcement: ",
+    "choices": [
+      {
+        "text": "Only if you are at fault in a collision"
+      },
+      {
+        "text": "If you are involved in a collision or stopped for a citation"
+      },
+      {
+        "text": "Only when you renew your driver's license"
+      },
+      {
+        "text": "You do not have to show proof of insurance"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You must have evidence of financial responsibility, such as proof of insurance, with you whenever you drive. You must always show proof of insurance and your license to an officer upon request after a traffic stop or collision.",
+    "tags": [
+      "Insurance",
+      "Legal Requirements"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 10: Financial Responsibility, Insurance Requirements, and Collisions; dmv-cheat-sheet-california-en-car-premium.pdf — Page 12"
+  },
+  {
+    "id": "34ee100c-73c3-49c5-92c7-4ff6179c4d2a",
+    "prompt": "If you drive 55 mph in a 55 mph zone, you can be given a speeding ticket: ",
+    "choices": [
+      {
+        "text": "Never, as you are driving at the speed limit"
+      },
+      {
+        "text": "If the road or weather conditions require a slower speed"
+      },
+      {
+        "text": "Only if a police officer is present"
+      },
+      {
+        "text": "If you are in the left lane"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "California has a 'Basic Speed Law,' which means that you may never drive faster than would be safe in current conditions. Even if your speed is slower than the posted limit, you may still be cited if you are going too fast for conditions.",
+    "tags": [
+      "Speed Laws",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 12"
+  },
+  {
+    "id": "46ac8cc8-6048-40ab-a33b-a8876d2e4894",
+    "prompt": "It is legal to drive with an alcoholic beverage container that has been opened only if the container is: ",
+    "choices": [
+      {
+        "text": "In the glove compartment"
+      },
+      {
+        "text": "In the trunk"
+      },
+      {
+        "text": "On the back seat"
+      },
+      {
+        "text": "Under the driver's seat"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Any opened alcoholic beverage container must be kept in the trunk of the vehicle, or in another place where passengers do not sit. Keeping an opened alcoholic drink in the glove compartment is specifically prohibited.",
+    "tags": [
+      "Alcohol",
+      "Laws"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 9: Alcohol and Drugs; dmv-cheat-sheet-california-en-car-premium.pdf — Page 12"
+  },
+  {
+    "id": "39afb23f-4f02-4597-9f39-f90e0e194797",
+    "prompt": "You want to turn left at an upcoming corner. Yield the right-of-way to: ",
+    "choices": [
+      {
+        "text": "Only vehicles coming from your left"
+      },
+      {
+        "text": "All approaching vehicles"
+      },
+      {
+        "text": "Only vehicles that are closer to the intersection"
+      },
+      {
+        "text": "You have the right-of-way when turning left"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When making a left turn, you must yield to pedestrians, bicyclists, or other vehicles moving on their green light.",
+    "tags": [
+      "Right-of-Way",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 12"
+  },
+  {
+    "id": "44bd895b-040b-44b2-87f9-6c006aac4669",
+    "prompt": "There is a vehicle stopped on the right shoulder of the road with its hazard lights on. You should: ",
+    "choices": [
+      {
+        "text": "Speed up to pass quickly"
+      },
+      {
+        "text": "Slow down and pass very carefully"
+      },
+      {
+        "text": "Stop and offer assistance"
+      },
+      {
+        "text": "Change lanes to the far left"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you see a vehicle's hazard lights ahead, slow down. There may be a collision or other road emergency ahead. Stop and give assistance if asked by anyone, or pass very carefully.",
+    "tags": [
+      "Defensive Driving",
+      "Emergency Situations"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 10: Financial Responsibility, Insurance Requirements, and Collisions; dmv-cheat-sheet-california-en-car-premium.pdf — Page 13"
+  },
+  {
+    "id": "9026f2a2-ed3c-43bd-b2f9-35be802af66b",
+    "prompt": "Before you change lanes, you should check your mirrors and: ",
+    "choices": [
+      {
+        "text": "Turn on your radio"
+      },
+      {
+        "text": "Glance over your shoulder"
+      },
+      {
+        "text": "Honk your horn"
+      },
+      {
+        "text": "Speed up"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Before changing lanes, it is very important to check behind you. You should look over your shoulder to ensure that you are not getting in the way of vehicles in the lane you want to enter.",
+    "tags": [
+      "Lane Changing",
+      "Defensive Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 13"
+  },
+  {
+    "id": "3340907f-49b1-4801-813b-743aa4922c3b",
+    "prompt": "You want to park downhill on a two-way road and there is no curb. Which way do you turn your front wheels?",
+    "choices": [
+      {
+        "text": "Left, toward the center of the road"
+      },
+      {
+        "text": "Right, toward the side of the road"
+      },
+      {
+        "text": "Straight ahead"
+      },
+      {
+        "text": "It does not matter"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When parking facing downhill on a road with or without a curb, turn your front wheels toward the edge of the road so your vehicle will roll away from traffic if the brakes fail.",
+    "tags": [
+      "Parking",
+      "Hill Parking"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 13"
+  },
+  {
+    "id": "5d2e43a3-3473-4999-800e-aa57f25df85b",
+    "prompt": "You want to pass a bicyclist in a narrow traffic lane when an oncoming vehicle is approaching. You should: ",
+    "choices": [
+      {
+        "text": "Pass the bicyclist quickly"
+      },
+      {
+        "text": "Slow down and let the vehicle pass you before you pass the bicyclist"
+      },
+      {
+        "text": "Honk to warn both the bicyclist and the other driver"
+      },
+      {
+        "text": "Squeeze between the bicyclist and the other vehicle"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In this situation, you should take on one danger at a time. Rather than trying to squeeze between the bicyclist and the other vehicle, you should slow down to let the other vehicle pass, and then pass the bicyclist when it is safe to do so.",
+    "tags": [
+      "Passing",
+      "Bicycle Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 13"
+  },
+  {
+    "id": "fcfcb530-6827-4bb6-90ee-22dfbf4de888",
+    "prompt": "Always carefully look for motorcycles before you change lanes because: ",
+    "choices": [
+      {
+        "text": "They are required to yield to cars"
+      },
+      {
+        "text": "Their small size can make them hard to see"
+      },
+      {
+        "text": "They are not allowed in all lanes"
+      },
+      {
+        "text": "They are slower than cars"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You should check carefully for motorcycles when changing lanes because their small size makes it easy for them to disappear into your blind spots.",
+    "tags": [
+      "Motorcycle Safety",
+      "Lane Changing"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 14"
+  },
+  {
+    "id": "d24a6b38-ace2-4c34-a794-f0839b98be04",
+    "prompt": "Drivers must use their seat belt: ",
+    "choices": [
+      {
+        "text": "Only on the freeway"
+      },
+      {
+        "text": "And failure to do so will result in a traffic ticket"
+      },
+      {
+        "text": "Only on long trips"
+      },
+      {
+        "text": "Only if they are driving faster than 30 mph"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Drivers must always wear seat belts and may be cited for failure to do so.",
+    "tags": [
+      "Seat Belts",
+      "Laws"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 14"
+  },
+  {
+    "id": "8d303f67-ca84-461a-87df-d1299e85ce10",
+    "prompt": "You should not start across an intersection if you know you will block the intersection when the light turns red: ",
+    "choices": [
+      {
+        "text": "Unless you are in a hurry"
+      },
+      {
+        "text": "Under any circumstances"
+      },
+      {
+        "text": "If there are pedestrians waiting to cross"
+      },
+      {
+        "text": "If there are other cars behind you"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Even if the signal is green, you must not enter an intersection unless you can get completely across before the light turns red. If you block the intersection, you can be cited.",
+    "tags": [
+      "Intersections",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 14"
+  },
+  {
+    "id": "ecdb5bef-f44d-4d7f-8db2-08141863090f",
+    "prompt": "A pedestrian starts to cross the street after the 'Don't Walk' signal begins to flash. The pedestrian is in the middle of the street when your signal light changes to green. You should: ",
+    "choices": [
+      {
+        "text": "Honk to make the pedestrian hurry"
+      },
+      {
+        "text": "Wait until the pedestrian crosses the street before proceeding"
+      },
+      {
+        "text": "Drive around the pedestrian"
+      },
+      {
+        "text": "Proceed, as you have the right-of-way"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "At a green light, you must give the right-of-way to any vehicle, bicyclist, or pedestrian in the intersection. If a pedestrian begins crossing the street after the traffic signal light starts flashing, wait until they have crossed the street before proceeding.",
+    "tags": [
+      "Pedestrian Safety",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 14"
+  },
+  {
+    "id": "a57fde85-5069-4673-807e-fbf1c7ac9ab1",
+    "prompt": "A vehicle suddenly cuts in front of you, creating a hazard. What should you do first?",
+    "choices": [
+      {
+        "text": "Swerve into the next lane"
+      },
+      {
+        "text": "Take your foot off the gas pedal"
+      },
+      {
+        "text": "Brake hard"
+      },
+      {
+        "text": "Honk your horn"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If a vehicle merges in front of you too closely, take your foot off of the accelerator. This will create space between you and the vehicle ahead without requiring you to slam on your brakes or swerve into another lane.",
+    "tags": [
+      "Defensive Driving",
+      "Emergency Situations"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 14"
+  },
+  {
+    "id": "588c8b02-fe52-4d6c-9f3f-57659249a21e",
+    "prompt": "A safety zone is a specially marked area for passengers to get on or off of buses or trolleys. You may not drive through a safety zone: ",
+    "choices": [
+      {
+        "text": "If a bus is present"
+      },
+      {
+        "text": "At any time for any reason"
+      },
+      {
+        "text": "If pedestrians are present"
+      },
+      {
+        "text": "Unless you are in a hurry"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You may never drive through a safety zone. This space is set aside for pedestrians.",
+    "tags": [
+      "Safety Zones",
+      "Illegal Maneuvers"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 15"
+  },
+  {
+    "id": "4c45f8ba-e0b9-4917-a241-e201b92ede49",
+    "prompt": "A red arrow pointing to the right on a traffic light means you may: ",
+    "choices": [
+      {
+        "text": "Turn right after stopping"
+      },
+      {
+        "text": "Not turn in that direction until the light turns green"
+      },
+      {
+        "text": "Turn right if the way is clear"
+      },
+      {
+        "text": "Proceed with caution"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A red arrow means 'stop.' You must remain stopped until a green light or green arrow appears. Do not turn against a red arrow.",
+    "tags": [
+      "Traffic Signals",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 15"
+  },
+  {
+    "id": "191694f1-568b-4ebb-8c1e-ad7912d4f9b0",
+    "prompt": "An orange and red triangular sign on a vehicle always means: ",
+    "choices": [
+      {
+        "text": "Yield"
+      },
+      {
+        "text": "Slow-moving vehicle"
+      },
+      {
+        "text": "No passing"
+      },
+      {
+        "text": "Construction ahead"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Slow-moving vehicles, such as farm tractors and road maintenance vehicles, display an orange and red triangle on the back.",
+    "tags": [
+      "Traffic Signs",
+      "Vehicle Markings"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 15"
+  },
+  {
+    "id": "5ee7eb46-9107-46f8-aa7b-8c9c97b4468b",
+    "prompt": "You must yield the right-of-way to an emergency vehicle that is using its siren and flashing lights by: ",
+    "choices": [
+      {
+        "text": "Stopping wherever you are"
+      },
+      {
+        "text": "Driving as closely to the right edge of the road as possible and stopping"
+      },
+      {
+        "text": "Speeding up to get out of the way"
+      },
+      {
+        "text": "Following the emergency vehicle"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You must yield the right-of-way to any emergency vehicle that is using its siren and flashing lights. Do this by driving to the right edge of the road and stopping, taking care not to stop in an intersection.",
+    "tags": [
+      "Right-of-Way",
+      "Emergency Vehicles"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 15"
+  },
+  {
+    "id": "32847e54-7563-4714-9222-d6c861d5b317",
+    "prompt": "When a school bus is stopped on the road ahead to load or unload children, you must: ",
+    "choices": [
+      {
+        "text": "Slow down and pass carefully"
+      },
+      {
+        "text": "Come to a complete stop until the red lights stop flashing and the stop arm is withdrawn"
+      },
+      {
+        "text": "Stop only if you are on the same side of the road"
+      },
+      {
+        "text": "Honk to let the children know you are there"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When a school bus is stopped on the road ahead with its lights flashing and its stop arm extended, you must come to a complete stop and wait to proceed until the lights have stopped flashing and the stop arm is withdrawn.",
+    "tags": [
+      "School Bus Safety",
+      "Stopping"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 15"
+  },
+  {
+    "id": "da62d1a6-db10-4200-ad6b-cd6d40ea1fe2",
+    "prompt": "You must look for bicyclists in the same lanes used by motor vehicles because they: ",
+    "choices": [
+      {
+        "text": "Are not allowed on sidewalks"
+      },
+      {
+        "text": "Are entitled to share the road with motor vehicles"
+      },
+      {
+        "text": "Are hard to see"
+      },
+      {
+        "text": "Are unpredictable"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Bicyclists have the right to operate on the road and may lawfully be permitted to ride on certain sections of freeways where there is no alternate route and bicycling is not forbidden by a sign.",
+    "tags": [
+      "Bicycle Safety",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 16"
+  },
+  {
+    "id": "f9a73c6b-deb3-4ef0-ae77-422057f38cd6",
+    "prompt": "You may make a left turn on a red light only from a: ",
+    "choices": [
+      {
+        "text": "Two-way street onto a one-way street"
+      },
+      {
+        "text": "One-way street onto a one-way street"
+      },
+      {
+        "text": "One-way street onto a two-way street"
+      },
+      {
+        "text": "You may never make a left turn on a red light"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You may turn left against a red light when you are turning from a one-way street onto a one-way street. Make sure there is no sign prohibiting the turn.",
+    "tags": [
+      "Turns",
+      "Traffic Signals"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 16"
+  },
+  {
+    "id": "d44bf7e1-e2a3-4ed4-820c-be6b8b21985e",
+    "prompt": "When should you yield your legal right-of-way?",
+    "choices": [
+      {
+        "text": "Never"
+      },
+      {
+        "text": "Whenever it helps prevent collisions"
+      },
+      {
+        "text": "Only to emergency vehicles"
+      },
+      {
+        "text": "Only when a police officer is present"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Never assume other drivers will give you the right-of-way. Yield your right-of-way whenever it helps prevent collisions.",
+    "tags": [
+      "Right-of-Way",
+      "Defensive Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 16"
+  },
+  {
+    "id": "0cc021e7-b90d-4b3f-b57b-2dfc476f67b8",
+    "prompt": "When may you legally drive around or under a railroad crossing gate?",
+    "choices": [
+      {
+        "text": "If you don't see a train coming"
+      },
+      {
+        "text": "Never"
+      },
+      {
+        "text": "If the gate is opening"
+      },
+      {
+        "text": "If other cars are doing it"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Do not go around or under any lowered gate at a railroad crossing. Once the gate is raised, do not proceed across the tracks until you can see clearly in both directions and are sure there are no trains coming.",
+    "tags": [
+      "Railroad Crossings",
+      "Illegal Maneuvers"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 16"
+  },
+  {
+    "id": "a4f3e865-b3a8-4a72-ba32-5e68264504f5",
+    "prompt": "If you are convicted of driving with an excessive blood alcohol concentration (BAC), you may be sentenced to serve: ",
+    "choices": [
+      {
+        "text": "Community service"
+      },
+      {
+        "text": "Up to six months in jail"
+      },
+      {
+        "text": "A fine of up to $500"
+      },
+      {
+        "text": "A warning"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you are convicted of DUI for the first time and you have an excessive BAC level, you may be sentenced to serve up to six months in jail and may be required to pay a fine between $390 and $1,000.",
+    "tags": [
+      "DUI",
+      "Penalties"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 9: Alcohol and Drugs; dmv-cheat-sheet-california-en-car-premium.pdf — Page 16"
+  },
+  {
+    "id": "6e7e0254-537f-44fd-81cc-4c2f4ee554a9",
+    "prompt": "There are two traffic lanes moving in your direction. You are driving in the left lane and many vehicles are passing you on the right. If the driver behind you wishes to drive faster, you should: ",
+    "choices": [
+      {
+        "text": "Stay in the left lane"
+      },
+      {
+        "text": "Move into the right lane when it is safe"
+      },
+      {
+        "text": "Speed up"
+      },
+      {
+        "text": "Slow down"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "To drive quickly, pass, or turn left, use the left lane. Use the right lane when driving more slowly than surrounding traffic, entering the road, or turning right.",
+    "tags": [
+      "Lane Usage",
+      "Freeway Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 17"
+  },
+  {
+    "id": "b119336d-e164-4615-ba93-ce679ed99b17",
+    "prompt": "While driving at night, a vehicle coming toward you has its high beams on, making it hard for you to see the road ahead. You should: ",
+    "choices": [
+      {
+        "text": "Turn on your high beams"
+      },
+      {
+        "text": "Look ahead toward the right edge of your lane"
+      },
+      {
+        "text": "Look directly at the other vehicle's headlights"
+      },
+      {
+        "text": "Close your eyes briefly"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If an oncoming driver fails to dim their high beams, you should avoid looking directly at the headlights. Instead, look toward the right edge of your lane and watch the oncoming vehicle out of the corner of your eye.",
+    "tags": [
+      "Night Driving",
+      "Headlights"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 17"
+  },
+  {
+    "id": "fb7702e8-8572-4c7d-8c2c-84e5fbe112ec",
+    "prompt": "You should increase the distance between your vehicle and the vehicle ahead when you: ",
+    "choices": [
+      {
+        "text": "Are driving on a dry road"
+      },
+      {
+        "text": "Are being tailgated by another driver"
+      },
+      {
+        "text": "Are driving slowly"
+      },
+      {
+        "text": "Are on a one-way street"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When being tailgated, create extra space in front of your vehicle and do not brake suddenly. Slow down gradually or merge into another lane to prevent a collision with the tailgater.",
+    "tags": [
+      "Defensive Driving",
+      "Following Distance"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 17"
+  },
+  {
+    "id": "d55030a1-6cf4-4266-8d99-b388959586d9",
+    "prompt": "Check your rearview mirrors: ",
+    "choices": [
+      {
+        "text": "Only when you are about to change lanes"
+      },
+      {
+        "text": "Often to see how traffic is moving behind you"
+      },
+      {
+        "text": "Only when you are slowing down or stopping"
+      },
+      {
+        "text": "Only when you are backing up"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When driving, do not develop a fixed stare. Frequently check your rearview mirrors so you know the positions of vehicles near you.",
+    "tags": [
+      "Defensive Driving",
+      "Scanning"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 17"
+  },
+  {
+    "id": "1c49c206-7eb2-4a6f-a68e-7c0fa7a0e5c3",
+    "prompt": "At an uncontrolled intersection where you cannot see cross traffic until you are just about to enter the intersection, the speed limit is: ",
+    "choices": [
+      {
+        "text": "20 mph"
+      },
+      {
+        "text": "15 mph"
+      },
+      {
+        "text": "25 mph"
+      },
+      {
+        "text": "10 mph"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The speed limit for a blind intersection is 15 mph. An intersection is considered 'blind' if there are no stop signs on any corner and you cannot see for 100 feet in either direction during the last 100 feet before crossing.",
+    "tags": [
+      "Speed Limits",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 18"
+  },
+  {
+    "id": "d5da9b20-ed40-4e46-8646-bac37e757747",
+    "prompt": "If your vehicle starts to lose traction because of water on the road, you should: ",
+    "choices": [
+      {
+        "text": "Brake hard"
+      },
+      {
+        "text": "Slow down gradually and not apply the brakes"
+      },
+      {
+        "text": "Speed up to get through the water quickly"
+      },
+      {
+        "text": "Swerve from side to side"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When driving in heavy rain at speeds as low as 30 mph, your tires may lose all contact with the road and instead ride up on a layer of water above the surface of the road. This is called 'hydroplaning.' If your vehicle starts to hydroplane, slow down gradually and do not apply the brakes.",
+    "tags": [
+      "Driving Conditions",
+      "Hydroplaning"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 18"
+  },
+  {
+    "id": "7cc8d103-cc29-407b-9d64-a969efad0196",
+    "prompt": "You are crossing an intersection and an emergency vehicle is approaching while using its siren and flashing lights. You should: ",
+    "choices": [
+      {
+        "text": "Stop immediately in the intersection"
+      },
+      {
+        "text": "Continue through the intersection, pull to the right, and stop"
+      },
+      {
+        "text": "Speed up to clear the intersection"
+      },
+      {
+        "text": "Turn at the intersection"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you are in an intersection when you see an emergency vehicle approaching while using its flashing lights and/or siren, continue through the intersection and then drive to the right and stop.",
+    "tags": [
+      "Emergency Vehicles",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 18"
+  },
+  {
+    "id": "3ec9115b-8aae-4d0e-9eb1-c8d751eb83f9",
+    "prompt": "A peace officer is signaling for you to drive to the edge of the roadway. You decide to ignore the officer's warning and flee the scene. You are guilty of a misdemeanor and can be punished by being: ",
+    "choices": [
+      {
+        "text": "Fined up to $500"
+      },
+      {
+        "text": "Jailed in the county jail for not more than one year"
+      },
+      {
+        "text": "Given a warning"
+      },
+      {
+        "text": "Required to attend traffic school"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Any person, while operating a motor vehicle, who willfully flees or attempts to evade a peace officer performing his or her duties is guilty of a misdemeanor punishable by imprisonment in a county jail for not more than one year.",
+    "tags": [
+      "Laws",
+      "Evading an Officer"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 18"
+  },
+  {
+    "id": "2a59b6fc-0ac5-461b-88f2-a1d3927a9c74",
+    "prompt": "The speed limit in a school zone where children are present is ____ unless otherwise posted.",
+    "choices": [
+      {
+        "text": "15 mph"
+      },
+      {
+        "text": "25 mph"
+      },
+      {
+        "text": "20 mph"
+      },
+      {
+        "text": "30 mph"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When driving within 500 to 1,000 feet of a school while children are outside or crossing the street, the speed limit is 25 mph, unless otherwise posted. Some school zones may have speed limits as low as 15 mph.",
+    "tags": [
+      "Speed Limits",
+      "School Zones"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 19"
+  },
+  {
+    "id": "6484ba64-23cb-4d74-9fa2-6f5e6805b0d8",
+    "prompt": "It is illegal to leave a child age ____ or younger alone in a vehicle.",
+    "choices": [
+      {
+        "text": "Five"
+      },
+      {
+        "text": "Six"
+      },
+      {
+        "text": "Seven"
+      },
+      {
+        "text": "Eight"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "It is illegal to leave a child who is age six or younger unattended in a vehicle. A child may be left in a car if they are under the supervision of a person age 12 or older.",
+    "tags": [
+      "Laws",
+      "Child Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 19"
+  },
+  {
+    "id": "8ce5243f-80d1-466d-9456-3d7c1c321d52",
+    "prompt": "When approaching a roundabout, you should always: ",
+    "choices": [
+      {
+        "text": "Speed up to merge smoothly"
+      },
+      {
+        "text": "Decrease your speed"
+      },
+      {
+        "text": "Stop before entering"
+      },
+      {
+        "text": "Honk to alert other drivers"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When approaching a roundabout, slow down. A roundabout is designed to be driven at a low speed.",
+    "tags": [
+      "Roundabouts",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 19"
+  },
+  {
+    "id": "0fb99f93-515d-4908-b826-935ea9ea7f1e",
+    "prompt": "When using a roundabout, drivers should: ",
+    "choices": [
+      {
+        "text": "Enter from the left"
+      },
+      {
+        "text": "Yield to traffic already in the roundabout"
+      },
+      {
+        "text": "Drive in a clockwise direction"
+      },
+      {
+        "text": "Stop in the roundabout to let other cars enter"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A roundabout is a circular intersection that usually does not include a traffic signal and flows in a counterclockwise direction around a central island. Motorists must enter from the right, yielding to traffic already in the roundabout, and follow the circle to the right until the desired roadway is reached.",
+    "tags": [
+      "Roundabouts",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 19"
+  },
+  {
+    "id": "410a342d-3d00-416b-9272-fa05bae18b1f",
+    "prompt": "If you pass a school bus that is stopped with its red lights flashing, you will: ",
+    "choices": [
+      {
+        "text": "Receive a warning"
+      },
+      {
+        "text": "Be fined up to $1,000"
+      },
+      {
+        "text": "Have your license suspended for 30 days"
+      },
+      {
+        "text": "Be required to take a driving course"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Drivers must come to a complete stop when approaching a school bus stopped with its red lights flashing. Failure to stop until the red lights stop flashing may result in license suspension and a fine of up to $1,000.",
+    "tags": [
+      "School Bus Safety",
+      "Penalties"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 19"
+  },
+  {
+    "id": "f958b1f3-1a5e-4f12-8d00-5736d109362e",
+    "prompt": "Placard abuse will result in: ",
+    "choices": [
+      {
+        "text": "A warning for the first offense"
+      },
+      {
+        "text": "Placard revocation, a fine, and/or jail time"
+      },
+      {
+        "text": "A fine of up to $100"
+      },
+      {
+        "text": "Community service"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Abuse of a disabled placard or plate is a misdemeanor. Placard abuse can result in the loss of special parking privileges, a fine of up to $1,000, and up to six months of jail time.",
+    "tags": [
+      "Disabled Parking",
+      "Penalties"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 20"
+  },
+  {
+    "id": "4e291efd-5619-4194-b644-63449246a3ca",
+    "prompt": "Fines in a construction zone are: ",
+    "choices": [
+      {
+        "text": "The same as normal fines"
+      },
+      {
+        "text": "Doubled"
+      },
+      {
+        "text": "Tripled"
+      },
+      {
+        "text": "At the discretion of the officer"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Fines for moving traffic violations are doubled in highway construction or maintenance zones where workers are present.",
+    "tags": [
+      "Construction Zones",
+      "Penalties"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 20"
+  },
+  {
+    "id": "d7abe6cd-7394-4e6c-96fd-39966e3f8959",
+    "prompt": "California's 'Move Over' law requires: ",
+    "choices": [
+      {
+        "text": "All vehicles to stop when an emergency vehicle is approaching"
+      },
+      {
+        "text": "All vehicles to vacate the lane closest to an emergency vehicle that is stopped with its lights flashing"
+      },
+      {
+        "text": "Only trucks to move over for emergency vehicles"
+      },
+      {
+        "text": "All vehicles to move over for any vehicle with its hazard lights on"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If an emergency vehicle with its lights on is stopped on the side of the road, California drivers are required to vacate the lane directly next to the vehicle, if possible. If a driver cannot move over safely, they must slow down and proceed with caution.",
+    "tags": [
+      "Laws",
+      "Emergency Vehicles"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 20"
+  },
+  {
+    "id": "d7a73264-943a-438b-9ea5-516017768386",
+    "prompt": "If you hit an animal with your vehicle while driving on a California highway, you should: ",
+    "choices": [
+      {
+        "text": "Continue driving"
+      },
+      {
+        "text": "Call the humane society"
+      },
+      {
+        "text": "Move the animal off the road"
+      },
+      {
+        "text": "Stop and wait for the animal to move"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you injure or kill an animal on the roadway, you should call CHP, the nearest humane society, or the police. You should not leave the animal to die or try to move the animal.",
+    "tags": [
+      "Accidents",
+      "Animal Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 10: Financial Responsibility, Insurance Requirements, and Collisions; dmv-cheat-sheet-california-en-car-premium.pdf — Page 20"
+  },
+  {
+    "id": "ed54225d-f96a-4a5a-ae7a-0378d50e6df6",
+    "prompt": "Abandoning an animal on the highway may result in: ",
+    "choices": [
+      {
+        "text": "A warning"
+      },
+      {
+        "text": "Jail time"
+      },
+      {
+        "text": "A fine of up to $100"
+      },
+      {
+        "text": "Community service"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "It is illegal to dump or abandon an animal on the highway. Doing so can result in six months of jail time, a fine of up to $1,000, or both.",
+    "tags": [
+      "Laws",
+      "Penalties"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 20"
+  },
+  {
+    "id": "4fc177bf-ce34-44e1-86b7-2346f43b1954",
+    "prompt": "To prevent tailgating, drivers should follow the: ",
+    "choices": [
+      {
+        "text": "Two-second rule"
+      },
+      {
+        "text": "Three-second rule"
+      },
+      {
+        "text": "Four-second rule"
+      },
+      {
+        "text": "Five-second rule"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Most rear-end collisions are caused by tailgating. To avoid tailgating, use the 'Three-Second Rule.'",
+    "tags": [
+      "Defensive Driving",
+      "Following Distance"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 21"
+  },
+  {
+    "id": "4811c0f8-bf0f-4a94-a995-10940e1755be",
+    "prompt": "If you come across livestock or other animals on the roadway, you should: ",
+    "choices": [
+      {
+        "text": "Honk to scare them away"
+      },
+      {
+        "text": "Slow down and stop"
+      },
+      {
+        "text": "Speed up to pass them quickly"
+      },
+      {
+        "text": "Swerve to avoid them"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you are driving and come across an animal of any kind in the road, try to slow down and stop if it's safe to do so. Swerving to avoid an animal can be dangerous because your vehicle may lose control and cause an accident.",
+    "tags": [
+      "Animal Safety",
+      "Defensive Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 21"
+  },
+  {
+    "id": "c181d032-ea8b-4f55-ae9b-56985c4dd696",
+    "prompt": "You should turn on your headlights: ",
+    "choices": [
+      {
+        "text": "One hour after sunset"
+      },
+      {
+        "text": "One half hour after sunset"
+      },
+      {
+        "text": "At sunset"
+      },
+      {
+        "text": "When it gets dark"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Headlights must be used one half hour after sunset until one half hour before sunrise.",
+    "tags": [
+      "Headlights",
+      "Night Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 21"
+  },
+  {
+    "id": "c0920489-5906-420a-8dbf-b617c1e08969",
+    "prompt": "What usually causes a locked wheel skid?",
+    "choices": [
+      {
+        "text": "Turning too sharply"
+      },
+      {
+        "text": "Braking too hard at a fast speed"
+      },
+      {
+        "text": "Accelerating too quickly"
+      },
+      {
+        "text": "Driving on a wet road"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A locked wheel skid is most commonly caused by a driver braking too hard while traveling at a high speed.",
+    "tags": [
+      "Skids",
+      "Braking"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 21"
+  },
+  {
+    "id": "2b268a97-5cb3-448d-a6e6-416eca73fed0",
+    "prompt": "If a green arrow turns into a solid green light, you: ",
+    "choices": [
+      {
+        "text": "Must stop"
+      },
+      {
+        "text": "May still turn, but you must yield to oncoming traffic"
+      },
+      {
+        "text": "Have the right-of-way to turn"
+      },
+      {
+        "text": "Must go straight"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If a green arrow turns into a solid green light, you may still turn in the direction that the arrow was pointing but you must first yield to pedestrians and oncoming traffic.",
+    "tags": [
+      "Traffic Signals",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 21"
+  },
+  {
+    "id": "52f7bad9-9ee8-4681-8028-8d7b5cf53150",
+    "prompt": "When making a right turn on a green light, you must: ",
+    "choices": [
+      {
+        "text": "Yield to pedestrians"
+      },
+      {
+        "text": "You have the right-of-way over pedestrians"
+      },
+      {
+        "text": "Honk to warn pedestrians"
+      },
+      {
+        "text": "Turn quickly"
+      }
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Unless a posted sign prohibits it, you may turn right or left at a steady green light. When turning, you must yield to other vehicles and pedestrians within the intersection.",
+    "tags": [
+      "Right-of-Way",
+      "Pedestrian Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 22"
+  },
+  {
+    "id": "c54304de-400a-4eb8-8321-67efcb8572f7",
+    "prompt": "When you drive through an area where children are playing, you should expect them: ",
+    "choices": [
+      {
+        "text": "To stay on the sidewalk"
+      },
+      {
+        "text": "To run out in front of you without looking"
+      },
+      {
+        "text": "To look both ways before crossing the street"
+      },
+      {
+        "text": "To be supervised by an adult"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You should always reduce your speed and use extra caution when children are in the vicinity. They may fail to understand the danger and may run out in front of you without looking.",
+    "tags": [
+      "Child Safety",
+      "Defensive Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 22"
+  },
+  {
+    "id": "249d2845-77b9-4bdc-9a3a-ff6c0033cc03",
+    "prompt": "If you stop at a railroad crossing with more than one track: ",
+    "choices": [
+      {
+        "text": "Proceed as soon as the first train passes"
+      },
+      {
+        "text": "Wait to proceed until you have a clear view of all tracks"
+      },
+      {
+        "text": "Cross the tracks quickly"
+      },
+      {
+        "text": "Inch forward to get a better view"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you are stopped at a railroad crossing with more than one track, do not start moving as soon as a train passes. Wait until you have a clear view down all tracks before you start across.",
+    "tags": [
+      "Railroad Crossings",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 22"
+  },
+  {
+    "id": "25d273db-6358-46fa-8203-e4fce6587e8f",
+    "prompt": "While backing, you should: ",
+    "choices": [
+      {
+        "text": "Only use your mirrors"
+      },
+      {
+        "text": "Turn your head and look through the rear window"
+      },
+      {
+        "text": "Look straight ahead"
+      },
+      {
+        "text": "Back up quickly"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When intending to back up, always check behind your vehicle before getting in. Children and small objects are difficult to see from the driver's seat. While backing, turn your head so you can see through the rear window. Do not depend only on your mirrors or sensors.",
+    "tags": [
+      "Backing",
+      "Safety"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 22"
+  },
+  {
+    "id": "f7ac0263-f754-4146-b7dc-ed051e17c23f",
+    "prompt": "To help prevent crashes, you should: ",
+    "choices": [
+      {
+        "text": "Drive aggressively"
+      },
+      {
+        "text": "Communicate with other road users"
+      },
+      {
+        "text": "Avoid eye contact with other drivers"
+      },
+      {
+        "text": "Stay in one lane"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Crashes often happen because one driver does something that other road users are not expecting. You should communicate with other motorists, bicyclists, and pedestrians by doing things like signaling when slowing down, stopping, or changing direction.",
+    "tags": [
+      "Defensive Driving",
+      "Communication"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 22"
+  },
+  {
+    "id": "59e7b5b7-1e72-4e84-8066-c38c7ecba7f3",
+    "prompt": "If you begin to feel tired while driving, the best thing to do is to: ",
+    "choices": [
+      {
+        "text": "Turn up the radio"
+      },
+      {
+        "text": "Stop driving"
+      },
+      {
+        "text": "Drink coffee"
+      },
+      {
+        "text": "Open a window"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Being fatigued while driving is similar in danger to driving under the influence of alcohol. If you begin to feel tired while driving, the best thing to do is to stop driving.",
+    "tags": [
+      "Drowsy Driving",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 5: An Introduction to Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 23"
+  },
+  {
+    "id": "079a4236-5f83-4ac1-ad6b-c2c91a8ba731",
+    "prompt": "If your car breaks down on a highway, you should: ",
+    "choices": [
+      {
+        "text": "Stay in your car with the doors locked"
+      },
+      {
+        "text": "Use your four-way flashers to warn other drivers"
+      },
+      {
+        "text": "Try to fix your car on the highway"
+      },
+      {
+        "text": "Get out of your car and stand behind it"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If your vehicle breaks down on the highway, you should signal before carefully exiting the roadway and turning on your hazard flashers. Get as far off the road as possible and park in a location where other drivers can easily see you.",
+    "tags": [
+      "Emergency Situations",
+      "Breakdowns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 5: An Introduction to Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 23"
+  },
+  {
+    "id": "5e840966-482d-44c7-8422-e332b3ae5594",
+    "prompt": "To pass a slower-moving vehicle on a two-lane, two-way road, you must: ",
+    "choices": [
+      {
+        "text": "Pass on the right"
+      },
+      {
+        "text": "Use the lane that belongs to oncoming traffic"
+      },
+      {
+        "text": "Honk before passing"
+      },
+      {
+        "text": "Pass on the shoulder"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Passing on a two-lane, two-way road requires good judgment because you must use the lane belonging to oncoming traffic to complete your pass.",
+    "tags": [
+      "Passing",
+      "Lane Usage"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 23"
+  },
+  {
+    "id": "532fcaea-3302-49c0-82b8-3104cd9c0099",
+    "prompt": "The most important thing to remember about speed management and curves is that you must: ",
+    "choices": [
+      {
+        "text": "Accelerate into the curve"
+      },
+      {
+        "text": "Slow down before you enter the curve"
+      },
+      {
+        "text": "Brake while in the curve"
+      },
+      {
+        "text": "Maintain your speed through the curve"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The most important thing to remember about driving in curves is that your vehicle's inertia may make it difficult to turn. To maintain control, it is essential that you slow down before entering the curve.",
+    "tags": [
+      "Speed Management",
+      "Curves"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 23"
+  },
+  {
+    "id": "3e3feb3c-18cb-46fd-8ce8-f59d342d6b40",
+    "prompt": "At an intersection with a stop sign, you should stop and: ",
+    "choices": [
+      {
+        "text": "Look right first, then left, then right again"
+      },
+      {
+        "text": "Look left first, then right, then left again"
+      },
+      {
+        "text": "Look only to the left"
+      },
+      {
+        "text": "Look only to the right"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When stopped at an intersection, you should first look to your left, as vehicles coming from the left are closer to you than vehicles coming from the right. Look to your right, then look to your left again, in case there are any vehicles coming from that direction that you did not see at first glance.",
+    "tags": [
+      "Intersections",
+      "Stopping"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 23"
+  },
+  {
+    "id": "8c6311ff-0610-4be4-ad8b-ac0c5f189097",
+    "prompt": "It is best to keep a space cushion: ",
+    "choices": [
+      {
+        "text": "Only in front of your vehicle"
+      },
+      {
+        "text": "On all sides of the vehicle"
+      },
+      {
+        "text": "Only behind your vehicle"
+      },
+      {
+        "text": "Only to the sides of your vehicle"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "To ensure that you will have time to react to hazards on the roadway, it is best to keep a cushion of space on all sides of your vehicle.",
+    "tags": [
+      "Defensive Driving",
+      "Space Cushion"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 24"
+  },
+  {
+    "id": "b9f35557-e008-4b72-bc3f-5229e86d33c7",
+    "prompt": "Allow a larger space cushion than usual when stopping: ",
+    "choices": [
+      {
+        "text": "On a level surface"
+      },
+      {
+        "text": "On an incline"
+      },
+      {
+        "text": "At a traffic light"
+      },
+      {
+        "text": "At a stop sign"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You should allow more space in front of your vehicle than usual when you are stopped on an uphill slope. If the vehicle in front of you rolls backward toward your vehicle when traffic begins to move again, it is less likely that there will be a collision.",
+    "tags": [
+      "Defensive Driving",
+      "Space Cushion"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 24"
+  },
+  {
+    "id": "8c5feee5-ced8-4b0a-9d98-12f0232e3e81",
+    "prompt": "When making a turn, you must ________ your speed.",
+    "choices": [
+      {
+        "text": "increase"
+      },
+      {
+        "text": "reduce"
+      },
+      {
+        "text": "maintain"
+      },
+      {
+        "text": "double"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When turning, you should reduce to a speed that allows you to maintain control of your vehicle, stay in your lane, and react to unexpected situations.",
+    "tags": [
+      "Turns",
+      "Speed Management"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 24"
+  },
+  {
+    "id": "ebabae94-eea6-4da9-b1ff-220f31dc5824",
+    "prompt": "When driving on slick roads, you should: ",
+    "choices": [
+      {
+        "text": "Brake hard"
+      },
+      {
+        "text": "Take turns more slowly than usual"
+      },
+      {
+        "text": "Follow other vehicles closely"
+      },
+      {
+        "text": "Make sudden moves"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "While it is always dangerous to drive too fast on slippery roads, this is especially true when driving in turns and curves. Be sure to approach them more slowly in slippery conditions than you would under normal circumstances.",
+    "tags": [
+      "Driving Conditions",
+      "Slippery Roads"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 24"
+  },
+  {
+    "id": "dea27c10-d2c8-4495-a72f-c917133742a4",
+    "prompt": "When driving on slippery roads, you should: ",
+    "choices": [
+      {
+        "text": "Decrease your following distance"
+      },
+      {
+        "text": "Increase your following distance"
+      },
+      {
+        "text": "Maintain your normal following distance"
+      },
+      {
+        "text": "Use your cruise control"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "On slippery roads, you should increase your following distance. It may take more time to stop your vehicle than it would under normal conditions.",
+    "tags": [
+      "Driving Conditions",
+      "Slippery Roads"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 24"
+  },
+  {
+    "id": "1723414b-b06d-4592-83b1-4ba49eed2e9e",
+    "prompt": "Roads freeze quickly when they are: ",
+    "choices": [
+      {
+        "text": "In direct sunlight"
+      },
+      {
+        "text": "Shaded"
+      },
+      {
+        "text": "Well-traveled"
+      },
+      {
+        "text": "Newly paved"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "In cold or wet weather, you should take special care on sections of road that are shaded by trees or buildings. These areas freeze more quickly than the rest of the road and are the last parts of the road to dry.",
+    "tags": [
+      "Driving Conditions",
+      "Icy Roads"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 25"
+  },
+  {
+    "id": "67fad7d6-87f4-4922-a340-fb8cfc6b7fea",
+    "prompt": "You are waiting in the intersection to complete a left turn. You should: ",
+    "choices": [
+      {
+        "text": "Turn your wheels to the left"
+      },
+      {
+        "text": "Signal and keep your wheels straight"
+      },
+      {
+        "text": "Turn your wheels to the right"
+      },
+      {
+        "text": "Turn off your signal"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You must always signal before turning or changing lanes. You should keep your wheels straight while waiting to make a left turn. If another vehicle hits you from behind, this ensures that you will not be pushed into oncoming traffic.",
+    "tags": [
+      "Turns",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 25"
+  },
+  {
+    "id": "6055c836-cd90-4505-bada-9d9eec20a6c7",
+    "prompt": "What does alcohol do to your driving skills and judgement?",
+    "choices": [
+      {
+        "text": "It improves driving skills but harms judgement"
+      },
+      {
+        "text": "It harms both driving skills and judgement"
+      },
+      {
+        "text": "It improves both driving skills and judgement"
+      },
+      {
+        "text": "It harms driving skills but improves judgement"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Alcohol negatively affects many skills needed for safe driving, including your reaction time and ability to see clearly. It can also harm your judgment of speed and distance, lower your inhibitions, and make you more prone to taking chances.",
+    "tags": [
+      "DUI",
+      "Alcohol Effects"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 9: Alcohol and Drugs; dmv-cheat-sheet-california-en-car-premium.pdf — Page 25"
+  },
+  {
+    "id": "674d1c6c-1d11-40f3-b5bb-b24397452225",
+    "prompt": "What is the only way to reduce your blood alcohol concentration (BAC)?",
+    "choices": [
+      {
+        "text": "Drinking coffee"
+      },
+      {
+        "text": "Allow your body time to get rid of the alcohol"
+      },
+      {
+        "text": "Taking a cold shower"
+      },
+      {
+        "text": "Exercising"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The only method that effectively reduces your BAC is to not drink alcohol for a period of time. Coffee, exercise, and cold showers cannot reduce your BAC or change the effects of alcohol.",
+    "tags": [
+      "DUI",
+      "BAC"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 25"
+  },
+  {
+    "id": "48cc4957-aa2c-4294-a278-84f1100f9aaf",
+    "prompt": "At an intersection with a yield sign, you should: ",
+    "choices": [
+      {
+        "text": "Stop completely"
+      },
+      {
+        "text": "Slow down and yield the right-of-way to other traffic"
+      },
+      {
+        "text": "Speed up to merge with traffic"
+      },
+      {
+        "text": "Proceed without slowing down"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A yield sign means that you must slow down and yield the right-of-way to traffic in the intersection or roadway you are entering.",
+    "tags": [
+      "Traffic Signs",
+      "Right-of-Way"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 25"
+  },
+  {
+    "id": "89c8af97-e921-4a24-b2bf-6e95978a9b8b",
+    "prompt": "If a transit vehicle is signaling to re-enter the main roadway following a stop, you must: ",
+    "choices": [
+      {
+        "text": "Honk to let them know you are there"
+      },
+      {
+        "text": "Yield"
+      },
+      {
+        "text": "Speed up to pass them"
+      },
+      {
+        "text": "Maintain your speed and lane position"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You must yield to any transit vehicle that is signaling to pull back onto the main roadway after it has stopped to load or unload passengers.",
+    "tags": [
+      "Right-of-Way",
+      "Public Transit"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 26"
+  },
+  {
+    "id": "f62775be-5bb9-46b7-b56c-4aec2524ffbc",
+    "prompt": "A good defensive driver: ",
+    "choices": [
+      {
+        "text": "Always has the right-of-way"
+      },
+      {
+        "text": "Looks out for the actions of other drivers"
+      },
+      {
+        "text": "Drives aggressively"
+      },
+      {
+        "text": "Focuses only on the road ahead"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A defensive driver looks out for the actions of other drivers and anticipates potential problems.",
+    "tags": [
+      "Defensive Driving",
+      "Safety"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 26"
+  },
+  {
+    "id": "3998b73a-79b8-408d-b1ec-95b6ba82acfd",
+    "prompt": "When driving in fog, rain, or snow, use: ",
+    "choices": [
+      {
+        "text": "High beams"
+      },
+      {
+        "text": "Low beams"
+      },
+      {
+        "text": "Parking lights"
+      },
+      {
+        "text": "No lights"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Low beam headlights should be used in fog, rain, and snow. The light from high beams will reflect back to the driver under these weather conditions, causing a glare that will make it difficult to see ahead.",
+    "tags": [
+      "Driving Conditions",
+      "Headlights"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 26"
+  },
+  {
+    "id": "f09a3f9e-f4ed-4d6c-a679-d0e55a6bc1ed",
+    "prompt": "If you experience a tire blowout: ",
+    "choices": [
+      {
+        "text": "Brake hard immediately"
+      },
+      {
+        "text": "Slow down gradually and use your brakes lightly"
+      },
+      {
+        "text": "Swerve to the side of the road"
+      },
+      {
+        "text": "Accelerate to regain control"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you experience a tire blowout, you should slow down gradually by taking your foot off of the accelerator. Don't apply the brakes until the vehicle has slowed considerably.",
+    "tags": [
+      "Emergency Situations",
+      "Tire Blowout"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 26"
+  },
+  {
+    "id": "c43a3d95-cd31-4da6-9edc-ad15cdbb67e2",
+    "prompt": "In rainy weather, you should be most careful when turning or stopping: ",
+    "choices": [
+      {
+        "text": "After it has been raining for a few hours"
+      },
+      {
+        "text": "During the first half hour of rain"
+      },
+      {
+        "text": "When the rain is light"
+      },
+      {
+        "text": "When the rain is heavy"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You should be extra careful when turning and stopping during the first half hour of rain. At this point, the oil from cars has not yet washed off the pavement and could be forming a slippery mixture with the rain.",
+    "tags": [
+      "Driving Conditions",
+      "Rainy Weather"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 26"
+  },
+  {
+    "id": "09bfcef2-0cc7-4755-9900-83ac12451897",
+    "prompt": "If two drivers arrive at the same time to a four-way intersection controlled by stop signs: ",
+    "choices": [
+      {
+        "text": "The driver on the left has the right-of-way"
+      },
+      {
+        "text": "The driver on the right has the right-of-way"
+      },
+      {
+        "text": "The driver who is going straight has the right-of-way"
+      },
+      {
+        "text": "The driver who signals first has the right-of-way"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Yield the right-of-way to the driver on your right at a four-way intersection if you both arrive to the intersection at the same time.",
+    "tags": [
+      "Right-of-Way",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 27"
+  },
+  {
+    "id": "aed982ac-8260-49a5-8ba5-d250461fbb90",
+    "prompt": "If worried, nervous, angry, or crying, a driver: ",
+    "choices": [
+      {
+        "text": "Should drive slowly"
+      },
+      {
+        "text": "Should take the time to focus on driving before starting the engine"
+      },
+      {
+        "text": "Should avoid freeways"
+      },
+      {
+        "text": "Should listen to calming music"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "You may not be able to drive well if you are worried, excited, crying, angry, or depressed. Emotions can distract you from your driving because your mind is focused on something else. Take time to calm down and get focused before driving.",
+    "tags": [
+      "Driver Condition",
+      "Emotions"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 5: An Introduction to Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 27"
+  },
+  {
+    "id": "ed5961ce-ff6f-4f62-b6f8-8adc34e6f9f8",
+    "prompt": "When encountering an aggressive driver, you should: ",
+    "choices": [
+      {
+        "text": "Challenge them to a race"
+      },
+      {
+        "text": "Avoid eye contact, slow down, and let them pass"
+      },
+      {
+        "text": "Honk and yell at them"
+      },
+      {
+        "text": "Block their path"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If another driver is threatening you or intentionally driving dangerously around you, remain calm and try to put as much distance between the two of you as possible. Slow down and let them pass. Do not make eye contact and do not make obscene gestures.",
+    "tags": [
+      "Aggressive Driving",
+      "Defensive Driving"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 27"
+  },
+  {
+    "id": "baa57eb8-6e45-4a90-9f6a-a946f132e251",
+    "prompt": "Distracted driving is: ",
+    "choices": [
+      {
+        "text": "Only a problem for new drivers"
+      },
+      {
+        "text": "Extremely risky behavior"
+      },
+      {
+        "text": "Acceptable if you are on a hands-free device"
+      },
+      {
+        "text": "Not as dangerous as speeding"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Distracted driving is extremely risky behavior that puts not only you and your passengers in danger, but also endangers pedestrians, bicyclists, and other motorists sharing the road.",
+    "tags": [
+      "Distracted Driving",
+      "Safety"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 27"
+  },
+  {
+    "id": "223f6350-0b2c-4b7c-8d19-6b5afb738726",
+    "prompt": "A single broken yellow line down the center of a two-lane road indicates: ",
+    "choices": [
+      {
+        "text": "Lanes are moving in the same direction and drivers are permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in opposite directions and drivers are permitted to pass when it is safe to do so"
+      },
+      {
+        "text": "Lanes are moving in opposite directions and drivers are not permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in the same direction and drivers are not permitted to pass"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Yellow lines are used to separate traffic moving in opposite directions. Dashed lines indicate that drivers directly next to the line are permitted to pass when it is safe to do so.",
+    "tags": [
+      "Lane Markings",
+      "Passing"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 27"
+  },
+  {
+    "id": "8c67134b-5a26-4f58-bf41-f7088f7371d3",
+    "prompt": "A single broken white line down the center of a two-lane road indicates: ",
+    "choices": [
+      {
+        "text": "Lanes are moving in opposite directions and drivers are permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in the same direction and drivers are permitted to pass when it is safe to do so"
+      },
+      {
+        "text": "Lanes are moving in the same direction and drivers are not permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in opposite directions and drivers are not permitted to pass"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "White lines are used to separate traffic moving in the same direction. Dashed lines indicate that drivers directly next to the line are permitted to pass when it is safe to do so.",
+    "tags": [
+      "Lane Markings",
+      "Passing"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 28"
+  },
+  {
+    "id": "fe4dfc83-4903-4a6c-a8a2-7a4350c54583",
+    "prompt": "A solid white line down the center of a two-lane road indicates: ",
+    "choices": [
+      {
+        "text": "Lanes are moving in opposite directions and drivers are not permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in the same direction and drivers are not permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in the same direction and drivers are permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in opposite directions and drivers are permitted to pass"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "White lines are used to separate traffic moving in the same direction. Solid lines indicate that drivers are not permitted to pass.",
+    "tags": [
+      "Lane Markings",
+      "Passing"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 28"
+  },
+  {
+    "id": "9be3f4a2-0477-488f-9958-806ead0be616",
+    "prompt": "A double solid yellow line down the center of a two-lane road indicates: ",
+    "choices": [
+      {
+        "text": "Lanes are moving in the same direction and drivers are not permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in opposite directions and drivers are not permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in opposite directions and drivers are permitted to pass"
+      },
+      {
+        "text": "Lanes are moving in the same direction and drivers are permitted to pass"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Yellow lines are used to separate traffic moving in opposite directions. Solid lines indicate that drivers are not permitted to pass.",
+    "tags": [
+      "Lane Markings",
+      "Passing"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 28"
+  },
+  {
+    "id": "d588f5e8-b115-49eb-baba-54f5da1d448a",
+    "prompt": "Signs that are colored orange are: ",
+    "choices": [
+      {
+        "text": "Regulatory signs"
+      },
+      {
+        "text": "Work zone signs"
+      },
+      {
+        "text": "Guide signs"
+      },
+      {
+        "text": "Warning signs"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Highway work zones are established according to the type of work underway along the roadway. Signs in work areas are typically diamond-shaped, orange, have black letters or symbols, and serve as a warning that people are working on or near the highway.",
+    "tags": [
+      "Traffic Signs",
+      "Construction Zones"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 28"
+  },
+  {
+    "id": "e46ce7c9-8ba9-41e8-8ad0-babffd334eb9",
+    "prompt": "Guide signs are signs that provide directional and mileage information to drivers.",
+    "choices": [
+      {
+        "text": "Green"
+      },
+      {
+        "text": "Blue"
+      },
+      {
+        "text": "Brown"
+      },
+      {
+        "text": "Yellow"
+      }
+    ],
+    "correctIndices": [
+      0
+    ],
+    "explanation": "Guide signs, sometimes known as destination signs, have a green background and provide directional and mileage information to specific destinations.",
+    "tags": [
+      "Traffic Signs",
+      "Guide Signs"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 28"
+  },
+  {
+    "id": "ea23da49-232e-4a8e-91cc-ae2092812def",
+    "prompt": "Regulatory signs are usually ____ and should always be obeyed.",
+    "choices": [
+      {
+        "text": "Yellow"
+      },
+      {
+        "text": "White"
+      },
+      {
+        "text": "Green"
+      },
+      {
+        "text": "Orange"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Regulatory signs regulate the movement of traffic. They are usually white with black markings and must always be obeyed by motorists.",
+    "tags": [
+      "Traffic Signs",
+      "Regulatory Signs"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 29"
+  },
+  {
+    "id": "26bdb6f7-cc43-42ca-b815-941283d61d0f",
+    "prompt": "Pennant-shaped signs indicate: ",
+    "choices": [
+      {
+        "text": "School zones"
+      },
+      {
+        "text": "No passing zones"
+      },
+      {
+        "text": "Railroad crossings"
+      },
+      {
+        "text": "Yield"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Pennant-shaped signs usually indicate no passing zones.",
+    "tags": [
+      "Traffic Signs",
+      "Sign Shapes"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 29"
+  },
+  {
+    "id": "f4f91b26-d380-4e75-9267-c54e8663df5e",
+    "prompt": "Pentagonal signs indicate: ",
+    "choices": [
+      {
+        "text": "No passing zones"
+      },
+      {
+        "text": "School zones"
+      },
+      {
+        "text": "Railroad crossings"
+      },
+      {
+        "text": "Stop signs"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Pentagonal signs indicate that you are in a school zone.",
+    "tags": [
+      "Traffic Signs",
+      "Sign Shapes"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 29"
+  },
+  {
+    "id": "64b3bf83-dcf4-4223-9008-832182d20d5e",
+    "prompt": "An octagonal sign is always a: ",
+    "choices": [
+      {
+        "text": "Yield sign"
+      },
+      {
+        "text": "Stop sign"
+      },
+      {
+        "text": "School zone sign"
+      },
+      {
+        "text": "Railroad crossing sign"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Octagonal signs are always stop signs.",
+    "tags": [
+      "Traffic Signs",
+      "Sign Shapes"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 29"
+  },
+  {
+    "id": "77ea65ae-277a-4e14-bb48-a7dda9123aba",
+    "prompt": "A diamond-shaped sign: ",
+    "choices": [
+      {
+        "text": "Is a regulatory sign"
+      },
+      {
+        "text": "Warns of existing or possible hazards"
+      },
+      {
+        "text": "Is a guide sign"
+      },
+      {
+        "text": "Indicates a school zone"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Diamond-shaped signs warn drivers of existing or potential driving hazards.",
+    "tags": [
+      "Traffic Signs",
+      "Sign Shapes"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 29"
+  },
+  {
+    "id": "b062ca32-59c7-4601-9cf9-c9046a27efee",
+    "prompt": "When approaching a steady yellow traffic light, drivers should: ",
+    "choices": [
+      {
+        "text": "Speed up to get through the intersection"
+      },
+      {
+        "text": "Slow to a stop, unless they are already within the intersection"
+      },
+      {
+        "text": "Continue at the same speed"
+      },
+      {
+        "text": "Stop immediately, even if in the intersection"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A steady yellow traffic light indicates that a red light is about to appear. Stop unless you are already within the intersection.",
+    "tags": [
+      "Traffic Signals",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 30"
+  },
+  {
+    "id": "35d7f968-83a6-43bd-8a56-ece19c0d7834",
+    "prompt": "When approaching a steady red traffic light, drivers should: ",
+    "choices": [
+      {
+        "text": "Slow down and proceed with caution"
+      },
+      {
+        "text": "Come to a complete stop"
+      },
+      {
+        "text": "Stop only if there is cross traffic"
+      },
+      {
+        "text": "Yield to oncoming traffic"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A steady red traffic light indicates that drivers must come to a complete stop.",
+    "tags": [
+      "Traffic Signals",
+      "Stopping"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 30"
+  },
+  {
+    "id": "237dc95d-a266-41bf-8842-7fc4cae595d1",
+    "prompt": "When approaching a flashing yellow light, drivers should: ",
+    "choices": [
+      {
+        "text": "Stop completely"
+      },
+      {
+        "text": "Slow down and proceed with caution"
+      },
+      {
+        "text": "Maintain their speed"
+      },
+      {
+        "text": "Treat it as a stop sign"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A flashing yellow light warns of a hazard. Slow down and proceed with caution.",
+    "tags": [
+      "Traffic Signals",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 30"
+  },
+  {
+    "id": "3e68539f-2cca-416e-9bad-f7b4679485a8",
+    "prompt": "When approaching a traffic signal displaying a flashing yellow arrow, drivers: ",
+    "choices": [
+      {
+        "text": "Have the right-of-way to turn left"
+      },
+      {
+        "text": "May turn left after yielding to oncoming traffic and pedestrians"
+      },
+      {
+        "text": "Must stop and wait for a green arrow"
+      },
+      {
+        "text": "Must go straight"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A flashing yellow arrow indicates that left turns are allowed in the direction of the arrow. However, the oncoming traffic has a green light and you must yield to oncoming traffic and pedestrians.",
+    "tags": [
+      "Traffic Signals",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 30"
+  },
+  {
+    "id": "b315f687-1752-49af-a962-11cb5b480ed5",
+    "prompt": "If an officer is directing traffic at a working traffic light, drivers should: ",
+    "choices": [
+      {
+        "text": "Follow the traffic light"
+      },
+      {
+        "text": "Follow the directions given by the officer"
+      },
+      {
+        "text": "Use their own judgment"
+      },
+      {
+        "text": "Stop and wait for the officer to leave"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Traffic signals are placed at intersections to keep traffic moving and to help prevent crashes. Drivers, pedestrians, and cyclists must obey these signals, except in instances when an officer is directing traffic.",
+    "tags": [
+      "Traffic Control",
+      "Law Enforcement"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 30"
+  },
+  {
+    "id": "f5affdc2-d8c8-4269-a805-976d80611530",
+    "prompt": "If a flagger is directing traffic in a construction zone, you must: ",
+    "choices": [
+      {
+        "text": "Follow the directions of other drivers"
+      },
+      {
+        "text": "Follow the directions given by the flagger"
+      },
+      {
+        "text": "Drive through the construction zone as quickly as possible"
+      },
+      {
+        "text": "Stop and wait for the flagger to leave"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Be prepared to reduce your speed and use caution when directed to do so by a sign, flagger, or law enforcement officer.",
+    "tags": [
+      "Construction Zones",
+      "Traffic Control"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 31"
+  },
+  {
+    "id": "4aaef9a5-f949-4c64-8269-4c952e0f2fdb",
+    "prompt": "What do speed limit signs indicate?",
+    "choices": [
+      {
+        "text": "The recommended speed"
+      },
+      {
+        "text": "The maximum or minimum speed that is legally allowed to be driven"
+      },
+      {
+        "text": "The speed for trucks only"
+      },
+      {
+        "text": "The speed for cars only"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Speed limit signs indicate the maximum or minimum safe speed that is allowed to be driven on a roadway. The maximum limits are for ideal conditions and you must reduce your speed when conditions require it.",
+    "tags": [
+      "Traffic Signs",
+      "Speed Limits"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 31"
+  },
+  {
+    "id": "77c33812-4cf1-4afd-8a3a-99e519bff82f",
+    "prompt": "High speeds ______ stopping distances and severity of crashes.",
+    "choices": [
+      {
+        "text": "decrease"
+      },
+      {
+        "text": "greatly increase"
+      },
+      {
+        "text": "do not affect"
+      },
+      {
+        "text": "slightly increase"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "High speeds greatly increase stopping distances and severity of crashes. The faster you drive, the greater the impact or striking power of your vehicle, should you be involved in a collision.",
+    "tags": [
+      "Speed Management",
+      "Safety"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 31"
+  },
+  {
+    "id": "328ddca9-73b7-4cf0-9f96-73c5a7bfb69f",
+    "prompt": "If two drivers arrive at the same time to an open intersection: ",
+    "choices": [
+      {
+        "text": "The driver on the left has the right-of-way"
+      },
+      {
+        "text": "The driver on the right has the right-of-way"
+      },
+      {
+        "text": "The driver who is going straight has the right-of-way"
+      },
+      {
+        "text": "The driver who signals first has the right-of-way"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you arrive to an open intersection at the same time as a vehicle to your right, you should yield the right-of-way to that vehicle.",
+    "tags": [
+      "Right-of-Way",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 31"
+  },
+  {
+    "id": "2b0275b8-2704-4759-acbe-4f02ac45f75d",
+    "prompt": "If you are driving in another driver's blind spot, you should: ",
+    "choices": [
+      {
+        "text": "Stay there"
+      },
+      {
+        "text": "Move forward or drop back so the other driver can see you"
+      },
+      {
+        "text": "Honk to let them know you are there"
+      },
+      {
+        "text": "Speed up to pass them"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Do not drive in someone else's blind spot. Move forward or drop back so that the other driver can see you.",
+    "tags": [
+      "Blind Spots",
+      "Defensive Driving"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 31"
+  },
+  {
+    "id": "db94c03b-f819-4f8b-8d3c-e8673cafea26",
+    "prompt": "Larger vehicles have: ",
+    "choices": [
+      {
+        "text": "Smaller blind spots"
+      },
+      {
+        "text": "Larger blind spots"
+      },
+      {
+        "text": "No blind spots"
+      },
+      {
+        "text": "The same size blind spots as cars"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The larger the vehicle, the larger the blind spots. Large trucks and SUVs have spots close to their rears that cannot be seen in their side or rearview mirrors.",
+    "tags": [
+      "Truck Safety",
+      "Blind Spots"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 32"
+  },
+  {
+    "id": "9dd9c758-960b-4385-9070-590168f4d9fb",
+    "prompt": "A driver entering interstate traffic from an entrance or acceleration ramp: ",
+    "choices": [
+      {
+        "text": "Has the right-of-way"
+      },
+      {
+        "text": "Should yield to drivers already on the interstate"
+      },
+      {
+        "text": "Should stop before merging"
+      },
+      {
+        "text": "Should merge at a slow speed"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If you are on an entrance or acceleration ramp and are entering interstate traffic, you should yield to drivers already on the interstate highway.",
+    "tags": [
+      "Freeway Driving",
+      "Merging"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 32"
+  },
+  {
+    "id": "126eb98e-5d93-4182-82c0-cec42cd91099",
+    "prompt": "If you are driving on the interstate and pass your exit, you should: ",
+    "choices": [
+      {
+        "text": "Back up on the shoulder to the exit"
+      },
+      {
+        "text": "Continue driving and use the next exit"
+      },
+      {
+        "text": "Make a U-turn at the next median opening"
+      },
+      {
+        "text": "Stop on the shoulder and wait for assistance"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Don't make a last-minute turn into an exit. If you pass your exit, you must go to the next one.",
+    "tags": [
+      "Freeway Driving",
+      "Exiting"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 6: Navigating the Roads; dmv-cheat-sheet-california-en-car-premium.pdf — Page 32"
+  },
+  {
+    "id": "4f748feb-9196-4c0b-8f9e-683ae2c64786",
+    "prompt": "Motorcycles are entitled to: ",
+    "choices": [
+      {
+        "text": "Half a lane"
+      },
+      {
+        "text": "The same full lane width as other motor vehicles"
+      },
+      {
+        "text": "The right side of the lane only"
+      },
+      {
+        "text": "The left side of the lane only"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Lane usage for the motorcyclist is critical. Motorcycles are entitled to the same full lane width as all other vehicles.",
+    "tags": [
+      "Motorcycle Safety",
+      "Lane Usage"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 32"
+  },
+  {
+    "id": "0ed75ad5-4ab3-4ed6-95f9-21bcf4cd2df5",
+    "prompt": "If your vehicle begins to skid, you should: ",
+    "choices": [
+      {
+        "text": "Brake hard"
+      },
+      {
+        "text": "Turn your steering wheel in the direction you want to go"
+      },
+      {
+        "text": "Accelerate"
+      },
+      {
+        "text": "Turn your steering wheel in the opposite direction of the skid"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "If your vehicle begins to skid, remain calm. Steer in the direction that you want to go and try not to overcorrect.",
+    "tags": [
+      "Skids",
+      "Emergency Situations"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 32"
+  },
+  {
+    "id": "7820b00e-2747-46a8-ac76-7238fc362647",
+    "prompt": "When approaching a flashing red traffic light, drivers should: ",
+    "choices": [
+      {
+        "text": "Proceed with caution"
+      },
+      {
+        "text": "Treat the light like a stop sign"
+      },
+      {
+        "text": "Treat the light like a yield sign"
+      },
+      {
+        "text": "Stop and wait for it to turn green"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Flashing red lights are used at dangerous intersections. Treat them like stop signs.",
+    "tags": [
+      "Traffic Signals",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 33"
+  },
+  {
+    "id": "4b24c44e-ae6e-4265-9587-7b1b5deacf20",
+    "prompt": "When approaching a steady green traffic light, drivers should: ",
+    "choices": [
+      {
+        "text": "Speed up to get through the intersection quickly"
+      },
+      {
+        "text": "Continue driving, unless there are vehicles or pedestrians already in the intersection"
+      },
+      {
+        "text": "Stop before entering the intersection"
+      },
+      {
+        "text": "Yield to traffic on the right"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "When approaching an intersection with a steady green traffic light, yield to pedestrians in the crosswalk and vehicles still in the intersection. You may continue driving, but should approach the intersection at a speed that will allow you to slow down and stop if the light changes before you get there.",
+    "tags": [
+      "Traffic Signals",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 33"
+  },
+  {
+    "id": "420ce4c3-1495-4ffe-b3ae-78ff1bda33d1",
+    "prompt": "When approaching a traffic signal displaying a steady yellow arrow, drivers: ",
+    "choices": [
+      {
+        "text": "Should speed up to make the turn"
+      },
+      {
+        "text": "Should slow to a stop, if it is safe to do so"
+      },
+      {
+        "text": "Must turn in the direction of the arrow"
+      },
+      {
+        "text": "Should proceed with caution"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A steady yellow arrow indicates that a red arrow is about to appear. Stop unless you are already within the intersection.",
+    "tags": [
+      "Traffic Signals",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 33"
+  },
+  {
+    "id": "e78add67-e257-41c7-b9dc-d0d94136d4d5",
+    "prompt": "When approaching a traffic signal displaying a steady green arrow, drivers: ",
+    "choices": [
+      {
+        "text": "Must stop before turning"
+      },
+      {
+        "text": "May turn in the direction of the arrow after yielding to traffic and pedestrians already in the intersection"
+      },
+      {
+        "text": "Have the absolute right-of-way"
+      },
+      {
+        "text": "Must wait for the green light"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "A green arrow displayed on a traffic signal tells drivers that they may turn in the direction of the arrow. You must be in the proper lane for such a turn. Yield the right-of-way to vehicles and pedestrians already in the intersection.",
+    "tags": [
+      "Traffic Signals",
+      "Turns"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 33"
+  },
+  {
+    "id": "a005a9ed-d7a2-4cd9-9708-20e1a4195507",
+    "prompt": "If a crossing guard is directing traffic in a school zone, you must: ",
+    "choices": [
+      {
+        "text": "Follow the speed limit"
+      },
+      {
+        "text": "Follow the directions given by the crossing guard"
+      },
+      {
+        "text": "Proceed with caution"
+      },
+      {
+        "text": "Stop and wait for the children to cross"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Be prepared to reduce your speed and use caution when directed to do so by a sign, crossing guard, or law enforcement officer. Always drive with extra caution in a school zone.",
+    "tags": [
+      "School Zones",
+      "Traffic Control"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 33"
+  },
+  {
+    "id": "e2e8432d-2c0e-4ed7-9d28-9faf17dfe617",
+    "prompt": "An 'End school zone' sign indicates: ",
+    "choices": [
+      {
+        "text": "The start of a school zone"
+      },
+      {
+        "text": "The end of a reduced speed zone"
+      },
+      {
+        "text": "A school crossing ahead"
+      },
+      {
+        "text": "A playground ahead"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "The end of a reduced speed school zone will be indicated by an 'End school zone' regulatory sign.",
+    "tags": [
+      "Traffic Signs",
+      "School Zones"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 34"
+  },
+  {
+    "id": "f8163509-6706-4b11-a83d-9bf44f075c2f",
+    "prompt": "Downward-facing triangular signs: ",
+    "choices": [
+      {
+        "text": "Warn of a hazard"
+      },
+      {
+        "text": "Tell drivers to yield"
+      },
+      {
+        "text": "Indicate a no-passing zone"
+      },
+      {
+        "text": "Indicate a school zone"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Downward-facing triangular signs usually indicate that drivers should yield.",
+    "tags": [
+      "Traffic Signs",
+      "Sign Shapes"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 34"
+  },
+  {
+    "id": "a29d90e2-4064-45fc-8ff3-37dfcfb4eb83",
+    "prompt": "Round signs indicate: ",
+    "choices": [
+      {
+        "text": "Stop signs"
+      },
+      {
+        "text": "Upcoming railroad crossings"
+      },
+      {
+        "text": "School zones"
+      },
+      {
+        "text": "Yield signs"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Round signs warn drivers of an upcoming railroad crossing area.",
+    "tags": [
+      "Traffic Signs",
+      "Sign Shapes"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 34"
+  },
+  {
+    "id": "03b08f7f-265b-482b-88ea-5c6a4344c6a9",
+    "prompt": "Crossbuck signs indicate: ",
+    "choices": [
+      {
+        "text": "No passing zones"
+      },
+      {
+        "text": "Railroad crossings"
+      },
+      {
+        "text": "School crossings"
+      },
+      {
+        "text": "Hospitals"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Crossbuck signs tell drivers to yield to trains at a railroad crossing.",
+    "tags": [
+      "Traffic Signs",
+      "Railroad Crossings"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 34"
+  },
+  {
+    "id": "2b8ebaaa-6f9d-4cbf-a416-2512adb06db4",
+    "prompt": "At a four-way stop: ",
+    "choices": [
+      {
+        "text": "The driver who is going straight has the right-of-way"
+      },
+      {
+        "text": "The driver to arrive first has the right-of-way"
+      },
+      {
+        "text": "The driver on the left has the right-of-way"
+      },
+      {
+        "text": "All drivers must proceed at the same time"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "At four-way stops, traffic from all four directions must stop. The first vehicle to reach the intersection should move forward first. If two vehicles reach the intersection at the same time, the driver on the left yields to the driver on the right.",
+    "tags": [
+      "Right-of-Way",
+      "Intersections"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 7: Laws and Rules of the Road; dmv-cheat-sheet-california-en-car-premium.pdf — Page 34"
+  },
+  {
+    "id": "471e4c57-d445-49b1-94a5-b7341696097a",
+    "prompt": "Remove all snow, frost, and ice from: ",
+    "choices": [
+      {
+        "text": "Only the windshield"
+      },
+      {
+        "text": "All windows"
+      },
+      {
+        "text": "Only the front and back windows"
+      },
+      {
+        "text": "Only the driver's side window"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "It is important that you are able to see clearly through all of your vehicle's windows, including the windshield. Remove all snow, ice, and frost from your vehicle's windows and mirrors before you start to drive.",
+    "tags": [
+      "Vehicle Maintenance",
+      "Safety"
+    ],
+    "source": "dmv-cheat-sheet-california-en-car-premium.pdf — Page 35"
+  },
+  {
+    "id": "7c69e94b-c356-460c-9ecb-97407940f5e4",
+    "prompt": "When passing a row of parked vehicles, you should: ",
+    "choices": [
+      {
+        "text": "Drive close to the parked vehicles"
+      },
+      {
+        "text": "Be prepared for a person or vehicle to unexpectedly enter your lane"
+      },
+      {
+        "text": "Speed up to pass quickly"
+      },
+      {
+        "text": "Honk to warn people"
+      }
+    ],
+    "correctIndices": [
+      1
+    ],
+    "explanation": "Keep a space between your vehicle and parked vehicles. A person may step out of a parked vehicle or out from between the parked vehicles without looking. A driver may begin moving their vehicle before realizing you are there.",
+    "tags": [
+      "Defensive Driving",
+      "Parking"
+    ],
+    "source": "CA DMV Driver Handbook 2025 — Section 8: Safe Driving; dmv-cheat-sheet-california-en-car-premium.pdf — Page 35"
+  }
+]
