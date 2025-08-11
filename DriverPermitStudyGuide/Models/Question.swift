@@ -3,6 +3,7 @@ import Foundation
 
 struct Question: Codable, Identifiable, Hashable {
     struct Choice: Codable, Hashable { var text: String }
+    struct OrderIndex: Hashable { var letterIndex: Int; var index: Int }
 
     var id: UUID
     var prompt: String
@@ -11,27 +12,10 @@ struct Question: Codable, Identifiable, Hashable {
     var explanation: String
     var tags: [String]
     var source: String?
-    let choiceOrder: [Int]
+    let choiceOrder: [OrderIndex]
 
     enum CodingKeys: String, CodingKey {
         case id, prompt, choices, correctIndices, explanation, tags, source
-    }
-
-    init(id: UUID,
-         prompt: String,
-         choices: [Choice],
-         correctIndices: [Int],
-         explanation: String,
-         tags: [String],
-         source: String? = nil) {
-        self.id = id
-        self.prompt = prompt
-        self.choices = choices
-        self.correctIndices = correctIndices
-        self.explanation = explanation
-        self.tags = tags
-        self.source = source
-        self.choiceOrder = choices.indices.shuffled()
     }
 
     init(from decoder: Decoder) throws {
@@ -45,6 +29,6 @@ struct Question: Codable, Identifiable, Hashable {
         tags = try c.decode([String].self, forKey: .tags)
         source = try c.decodeIfPresent(String.self, forKey: .source)
 
-        choiceOrder = choices.indices.shuffled()
+        choiceOrder = choices.indices.shuffled().enumerated().map(OrderIndex.init)
     }
 }

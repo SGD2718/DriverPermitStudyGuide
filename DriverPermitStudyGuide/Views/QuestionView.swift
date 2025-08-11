@@ -17,13 +17,12 @@ struct QuestionView: View {
                     .padding(.bottom, 2)
 
                 VStack(spacing: 8) {
-                    ForEach(question.choiceOrder, id: \.self) { idx in
+                    ForEach(question.choiceOrder, id: \.self) { orderIdx in
                         AnswerRow(
-                            index: idx,
-                            label: letter(for: idx),
-                            text: question.choices[idx].text,
-                            isSelected: selection == idx,
-                            isAnswer: question.correctIndices.contains(idx),
+                            label: letter(for: orderIdx.letterIndex),
+                            text: question.choices[orderIdx.index].text,
+                            isSelected: selection == orderIdx.index,
+                            isAnswer: question.correctIndices.contains(orderIdx.index),
                             showFeedback: showFeedback
                         )
                         .contentShape(Rectangle())
@@ -31,11 +30,11 @@ struct QuestionView: View {
                             guard !showFeedback else { return }
 
                             withAnimation(.spring(response: 0.25, dampingFraction: 0.9)) {
-                                selection = idx
+                                selection = orderIdx.index
                             }
                         }
                         
-                        .keyboardShortcut(KeyEquivalent(Character(String(idx+1))), modifiers: [])
+                        .keyboardShortcut(KeyEquivalent(Character(String(orderIdx.letterIndex+1))), modifiers: [])
                     }
                 }
             }
@@ -49,7 +48,6 @@ struct QuestionView: View {
 }
 
 struct AnswerRow: View {
-    let index: Int
     let label: String
     let text: String
     let isSelected: Bool

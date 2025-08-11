@@ -17,17 +17,7 @@ enum DifficultyLevel: String, Codable, CaseIterable, Identifiable {
 struct DifficultyHeuristics {
     // Phrases that make a choice obviously wrong in many DMV contexts
     static let obviousPhrases: [String] = [
-        "bright sunny day",
-        "greet a friend",
-        "honk and continue",
-        "ignore",
-        "business as usual",
-        "speed up",
-        "at any time",
-        "it doesn’t matter",
-        "any direction; it doesn’t matter",
-        "only at night",
-        "without stopping if clear"
+        
     ]
 
     static func numbers(in text: String) -> [Double] {

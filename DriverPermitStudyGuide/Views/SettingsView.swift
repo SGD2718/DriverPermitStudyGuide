@@ -8,21 +8,21 @@ struct SettingsView: View {
     var body: some View {
         Form {
             Section("Practice") {
-                Picker("Difficulty", selection: Binding(
-                    get: { store.difficultyFilter },
-                    set: { store.difficultyFilter = $0 }
-                )) {
-                    Text("All").tag(DifficultyLevel?.none)
-                    ForEach(DifficultyLevel.allCases) { lvl in
-                        Text(lvl.label).tag(DifficultyLevel?.some(lvl))
-                    }
-                }
-                .pickerStyle(.menu)
+//                Picker("Difficulty", selection: Binding(
+//                    get: { store.difficultyFilter },
+//                    set: { store.difficultyFilter = $0 }
+//                )) {
+//                    Text("All").tag(DifficultyLevel?.none)
+//                    ForEach(DifficultyLevel.allCases) { lvl in
+//                        Text(lvl.label).tag(DifficultyLevel?.some(lvl))
+//                    }
+//                }
+//                .pickerStyle(.menu)
 
-                Toggle("Hide trivial", isOn: Binding(
-                    get: { store.excludeTooEasy },
-                    set: { store.excludeTooEasy = $0 }
-                ))
+//                Toggle("Hide trivial", isOn: Binding(
+//                    get: { store.excludeTooEasy },
+//                    set: { store.excludeTooEasy = $0 }
+//                ))
 
                 Stepper(
                     "Active new batch: \(store.batchSize)",

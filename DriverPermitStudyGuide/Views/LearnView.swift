@@ -1,4 +1,3 @@
-
 // Views/LearnView.swift
 import SwiftUI
 import AppKit
@@ -84,31 +83,13 @@ HStack(spacing: 8) {
             
 
 Spacer()
-Button {
-    #if os(macOS)
-    // macOS 13+: Settings; older: Preferences. Try Settings first, then Preferences.
-    if !NSApp.sendAction(Selector(("showSettingsWindow:")), to: nil, from: nil) {
-        _ = NSApp.sendAction(Selector(("showPreferencesWindow:")), to: nil, from: nil)
-    }
-    #endif
-} label: {
+SettingsLink {
     Image(systemName: "gearshape.fill")
         .imageScale(.large)
         .help("Settings… (⌘,)")
-}
+} // This label mimics the previous button
 .buttonStyle(.borderless)
-HStack(spacing: 10) {
-    Picker("Difficulty", selection: $store.difficultyFilter) {
-        Text("All").tag(DifficultyLevel?.none)
-        ForEach(DifficultyLevel.allCases) { lvl in
-            Text(lvl.label).tag(DifficultyLevel?.some(lvl))
-        }
-    }
-    .pickerStyle(.menu)
 
-    Toggle("Hide trivial", isOn: $store.excludeTooEasy)
-        .toggleStyle(.switch)
-}
 .labelStyle(.titleAndIcon)
         }
     }
@@ -243,3 +224,4 @@ struct ErrorBanner: View {
         }
     }
 }
+
